@@ -34,6 +34,7 @@
 - **Anfang Juli** Admin-Dashboard mit Tabs + Suche + Monatsgruppen (skaliert für viele Einträge); SSR-sichtbare Reveals (Progressive Enhancement) nach Bug-Report des Vorstands; SEO-Paket (OG-Image, Apple-Icon, Twitter-Cards, Canonicals)
 
 ## Recently Done
+- **14.12.** Simons Feedback (WhatsApp 07.12.): Termine auf /gottesdienste aufklappbar (Beschreibung aus dem Admin, Ort, Anfahrt-Link — die Beschreibung wurde bisher nirgends öffentlich gezeigt); Mt 18,20 bricht nach dem Komma um; neue Beitrittserklärung (Stand 21.11.2026, BNP-Konto statt altem PEKAO-Konto, ohne angehängte Satzung → Link zur Satzung auf /beitritt)
 - **29.09.** „Immer aktuell" live: ISR stündlich + Client-Uhr, Ausfälle, Ablaufdaten, Admin-Warnungen; Fix: „Über uns"-Dropdown verursachte horizontales Scrollen bei ~1024 px
 - Social-Media-Paket in `social/` (302 ausgearbeitete Content-Ideen als Excel, Bios, Profilbilder, Gruppenbeschreibungen)
 - Simon-Anleitung als Word-Dokument (Netlify + Domain-Alternativen-Vergleich + Mail-Setup)

@@ -13,6 +13,8 @@ In drei Schritten zum Mitglied:
 2. Ausfüllen und unterschreiben.
 3. Scannen oder fotografieren und per E-Mail an [info@warschau-evangelisch.de](mailto:info@warschau-evangelisch.de) senden.
 
+Mit dem Beitritt erkennst du die [Satzung des Vereins](/satzung) an.
+
 Gerne darfst du die ausgedruckte Erklärung ebenfalls unterschrieben in den Gottesdienst mitbringen.
 
 Du findest uns in der Kirche an der ul. Miodowa 21, 00-246 Warszawa. Zugang über ul. Leona Schillera, 2. Stock (Synodalsaal).
