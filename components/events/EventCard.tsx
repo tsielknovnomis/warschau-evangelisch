@@ -44,7 +44,7 @@ export function EventCard({ event, highlight = false }: { event: ChurchEvent; hi
           </span>
         </summary>
         <div
-          className={`border-t px-5 pb-5 pt-4 text-sm leading-relaxed sm:ml-54 sm:border-t-0 sm:pl-0 sm:pt-0 ${
+          className={`border-t px-5 pb-5 pt-4 text-sm leading-relaxed sm:ml-54 sm:border-t-0 sm:pt-0 ${
             hl ? "border-white/15 text-bg/85" : "border-line text-ink/85"
           }`}
         >
