@@ -39,8 +39,11 @@ export default async function Page() {
       <Container className="pt-10">
         <figure className="ml-auto max-w-2xl border-r-[3px] border-gold/60 pr-5 text-right sm:pr-6">
           <blockquote className="font-display text-lg italic leading-snug text-aubergine sm:text-xl">
-            „Denn wo zwei oder drei versammelt sind in meinem Namen, da bin ich
-            mitten unter ihnen.“
+            {/* Two inline-blocks: the line breaks after the comma, not mid-clause */}
+            <span className="inline-block">
+              „Denn wo zwei oder drei versammelt sind in meinem Namen,
+            </span>{" "}
+            <span className="inline-block">da bin ich mitten unter ihnen.“</span>
           </blockquote>
           <figcaption className="mt-1.5 font-body text-xs font-semibold uppercase tracking-[0.16em] text-gold-deep">
             <a

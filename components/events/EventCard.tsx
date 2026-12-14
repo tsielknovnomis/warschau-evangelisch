@@ -1,19 +1,74 @@
 import type { ChurchEvent } from "@/lib/types";
 import { formatDate, formatTime } from "@/lib/format";
+import { siteConfig } from "@/lib/site-config";
+
+/** Our own venue links to the directions page, any other place to a map search. */
+function directionsHref(location: string): string {
+  return location.startsWith(siteConfig.address.street)
+    ? "/anfahrt"
+    : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(location)}`;
+}
 
 export function EventCard({ event, highlight = false }: { event: ChurchEvent; highlight?: boolean }) {
   const cancelled = Boolean(event.cancelled);
   const hl = highlight && !cancelled;
+  const box = `rounded-[4px] border ${
+    hl
+      ? "border-gold/50 bg-aubergine-deep text-bg"
+      : cancelled
+        ? "border-dashed border-line bg-surface/60"
+        : "border-line bg-surface"
+  }`;
+  const row = "flex flex-col gap-2 p-5 sm:flex-row sm:items-center sm:gap-6";
+
+  // A cancelled service already says everything in its note — nothing to open.
+  if (cancelled) {
+    return <article className={`${box} ${row}`}>{summary()}</article>;
+  }
+
+  const external = !event.location.startsWith(siteConfig.address.street);
   return (
-    <article
-      className={`flex flex-col gap-2 rounded-[4px] border p-5 sm:flex-row sm:items-center sm:gap-6 ${
-        hl
-          ? "border-gold/50 bg-aubergine-deep text-bg"
-          : cancelled
-            ? "border-dashed border-line bg-surface/60"
-            : "border-line bg-surface"
-      }`}
-    >
+    <article className={box}>
+      <details className="group">
+        <summary
+          className={`${row} relative cursor-pointer pr-10 sm:pr-5 list-none rounded-[4px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold [&::-webkit-details-marker]:hidden`}
+        >
+          {summary()}
+          <span
+            aria-hidden
+            className={`absolute bottom-5 right-5 text-sm transition-transform duration-300 group-open:rotate-180 sm:static ${
+              hl ? "text-gold-soft" : "text-gold-deep"
+            }`}
+          >
+            ↓
+          </span>
+        </summary>
+        <div
+          className={`border-t px-5 pb-5 pt-4 text-sm leading-relaxed sm:ml-54 sm:border-t-0 sm:pl-0 sm:pt-0 ${
+            hl ? "border-white/15 text-bg/85" : "border-line text-ink/85"
+          }`}
+        >
+          {event.description && <p className="whitespace-pre-line">{event.description}</p>}
+          <p className={event.description ? "mt-3" : ""}>
+            <span className="font-semibold">Ort:</span> {event.location}
+          </p>
+          <a
+            href={directionsHref(event.location)}
+            {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+            className={`mt-3 inline-block font-semibold underline-offset-2 hover:underline ${
+              hl ? "text-gold-soft" : "text-aubergine hover:text-gold-deep"
+            }`}
+          >
+            {external ? "Auf der Karte ansehen →" : "Anfahrt & Karte →"}
+          </a>
+        </div>
+      </details>
+    </article>
+  );
+
+  function summary() {
+    return (
+      <>
       <div className={`sm:w-48 sm:shrink-0 sm:border-r sm:pr-6 ${hl ? "sm:border-white/15" : "sm:border-line"}`}>
         <p
           className={`font-display text-lg ${
@@ -55,6 +110,7 @@ export function EventCard({ event, highlight = false }: { event: ChurchEvent; hi
           </>
         )}
       </div>
-    </article>
-  );
+      </>
+    );
+  }
 }
