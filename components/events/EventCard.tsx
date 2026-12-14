@@ -20,46 +20,39 @@ export function EventCard({ event, highlight = false }: { event: ChurchEvent; hi
         : "border-line bg-surface"
   }`;
   const row = "flex flex-col gap-2 p-5 sm:flex-row sm:items-center sm:gap-6";
+  const hover = hl
+    ? "transition-colors hover:border-gold"
+    : "transition-all hover:border-gold/50 hover:shadow-md";
 
   // A cancelled service already says everything in its note — nothing to open.
   if (cancelled) {
     return <article className={`${box} ${row}`}>{summary()}</article>;
   }
 
-  const external = !event.location.startsWith(siteConfig.address.street);
+  const ownVenue = event.location.startsWith(siteConfig.address.street);
   return (
-    <article className={box}>
+    <article className={`${box} ${hover}`}>
       <details className="group">
         <summary
-          className={`${row} relative cursor-pointer pr-10 sm:pr-5 list-none rounded-[4px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold [&::-webkit-details-marker]:hidden`}
+          className={`${row} cursor-pointer list-none rounded-[4px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold [&::-webkit-details-marker]:hidden`}
         >
           {summary()}
-          <span
-            aria-hidden
-            className={`absolute bottom-5 right-5 text-sm transition-transform duration-300 group-open:rotate-180 sm:static ${
-              hl ? "text-gold-soft" : "text-gold-deep"
-            }`}
-          >
-            ↓
-          </span>
         </summary>
         <div
-          className={`border-t px-5 pb-5 pt-4 text-sm leading-relaxed sm:ml-54 sm:border-t-0 sm:pt-0 ${
+          className={`space-y-3 border-t px-5 pb-5 pt-4 text-sm leading-relaxed sm:ml-54 sm:border-t-0 sm:pt-0 ${
             hl ? "border-white/15 text-bg/85" : "border-line text-ink/85"
           }`}
         >
           {event.description && <p className="whitespace-pre-line">{event.description}</p>}
-          <p className={event.description ? "mt-3" : ""}>
-            <span className="font-semibold">Ort:</span> {event.location}
-          </p>
+          {ownVenue && <p>{siteConfig.address.accessNote}</p>}
           <a
             href={directionsHref(event.location)}
-            {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-            className={`mt-3 inline-block font-semibold underline-offset-2 hover:underline ${
-              hl ? "text-gold-soft" : "text-aubergine hover:text-gold-deep"
+            {...(ownVenue ? {} : { target: "_blank", rel: "noopener noreferrer" })}
+            className={`inline-block font-semibold underline decoration-gold/60 underline-offset-4 ${
+              hl ? "text-gold-soft hover:text-white" : "text-aubergine hover:text-gold-deep"
             }`}
           >
-            {external ? "Auf der Karte ansehen →" : "Anfahrt & Karte →"}
+            {ownVenue ? "Anfahrt & Karte →" : "Auf der Karte ansehen →"}
           </a>
         </div>
       </details>
@@ -107,6 +100,11 @@ export function EventCard({ event, highlight = false }: { event: ChurchEvent; hi
                 </span>
               )}
             </div>
+            {/* Visible hint that the card opens (same wording style as the news cards) */}
+            <p className={`mt-3 font-body text-sm font-semibold ${hl ? "text-gold-soft" : "text-aubergine"}`}>
+              <span className="group-open:hidden">Mehr Infos ↓</span>
+              <span className="hidden group-open:inline">Weniger anzeigen ↑</span>
+            </p>
           </>
         )}
       </div>
