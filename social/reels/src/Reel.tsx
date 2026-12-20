@@ -15,7 +15,7 @@ const Shot: React.FC<{ clip: Clip }> = ({ clip }) => {
         src={staticFile(clip.src)}
         startFrom={Math.round((clip.from ?? 0) * fps)}
         muted
-        style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: clip.pos ?? "50% 50%", transform: `scale(${interpolate(t, [0, clip.dur], [z0, z1])})` }}
+        style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: clip.pos ?? "50% 50%", transformOrigin: clip.origin ?? "50% 50%", transform: `scale(${interpolate(t, [0, clip.dur], [z0, z1])})` }}
       />
     </AbsoluteFill>
   );
@@ -24,6 +24,7 @@ const Shot: React.FC<{ clip: Clip }> = ({ clip }) => {
 export const Reel: React.FC<ReelProps> = (p) => {
   const { fps } = useVideoConfig();
   const f = (s: number) => Math.round(s * fps);
+  const t = useCurrentFrame() / fps;
   let at = 0;
   return (
     <AbsoluteFill style={{ background: "#000" }}>
@@ -51,7 +52,7 @@ export const Reel: React.FC<ReelProps> = (p) => {
       </Sequence>
       <Sequence durationInFrames={f(p.endAt)}>
         <Hook hook={p.hook} />
-        <Captions words={p.words} offset={p.voAt} />
+        <Captions words={p.words} offset={p.voAt} top={p.rose && t >= p.rose.from && t < p.rose.to ? "76.5%" : undefined} />
       </Sequence>
       <Sequence from={f(p.endAt) - 6} durationInFrames={f(p.endDur) + 6}>
         <EndCard bg={p.endBg} />

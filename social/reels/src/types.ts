@@ -5,7 +5,7 @@ export type Clip = {
   from?: number; // seconds into the source
   dur: number; // seconds on the timeline
   zoom?: [number, number]; // slow scale from → to
-  pos?: string; // object-position, e.g. "50% 30%"
+  pos?: string; origin?: string; // object-position, e.g. "50% 30%"
 };
 
 export type HookPart = { t: string; hl?: boolean };

@@ -8,7 +8,7 @@ export function groupWords(words: Word[]): Word[][] {
   let cur: Word[] = [];
   for (const w of words) {
     const chars = cur.reduce((n, x) => n + x.w.length + 1, 0) + w.w.length;
-    if (cur.length > 0 && (cur.length >= 3 || chars > 17)) {
+    if (cur.length > 0 && (cur.length >= 3 || chars > 20)) {
       groups.push(cur);
       cur = [];
     }
@@ -54,10 +54,10 @@ export const Captions: React.FC<{ words: Word[]; offset: number; top?: string }>
         right: 0,
         display: "flex",
         justifyContent: "center",
-        gap: 6,
+        gap: 0,
         fontFamily: inter,
         fontWeight: 800,
-        fontSize: 60,
+        fontSize: 76,
         letterSpacing: "-0.01em",
         opacity: appear,
         transform: `translateY(${(1 - appear) * 10}px)`,
@@ -67,8 +67,8 @@ export const Captions: React.FC<{ words: Word[]; offset: number; top?: string }>
         <span
           key={i}
           style={{
-            padding: "4px 12px 8px",
-            borderRadius: 12,
+            padding: "5px 9px 10px",
+            borderRadius: 16,
             ...(i === active
               ? { background: C.box, color: "#fff", boxShadow: "0 4px 14px rgba(0,0,0,0.25)" }
               : { ...outline, opacity: i > active ? 0.8 : 1 }),

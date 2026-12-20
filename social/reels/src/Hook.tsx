@@ -11,6 +11,9 @@ export const Hook: React.FC<{ hook: ReelProps["hook"] }> = ({ hook }) => {
     extrapolateRight: "clamp",
   });
   if (o <= 0) return null;
+  // the first line always spans about three quarters of the width, as in the reference reels
+  const chars = hook.line1.reduce((n, part) => n + part.t.length + 1, -1);
+  const size = Math.min(88, Math.round(810 / (chars * 0.53)));
   return (
     <div
       style={{
@@ -23,12 +26,12 @@ export const Hook: React.FC<{ hook: ReelProps["hook"] }> = ({ hook }) => {
         opacity: o,
       }}
     >
-      <div style={{ fontWeight: 800, fontSize: 68, letterSpacing: "-0.015em", display: "flex", justifyContent: "center", gap: 4, flexWrap: "wrap" }}>
+      <div style={{ fontWeight: 800, fontSize: size, letterSpacing: "-0.015em", display: "flex", justifyContent: "center", gap: 0, flexWrap: "wrap" }}>
         {hook.line1.map((p, i) => (
           <span
             key={i}
             style={{
-              padding: "4px 12px 8px",
+              padding: "4px 9px 8px",
               borderRadius: 12,
               ...(p.hl ? { background: C.box, color: "#fff" } : outline),
             }}
@@ -38,7 +41,7 @@ export const Hook: React.FC<{ hook: ReelProps["hook"] }> = ({ hook }) => {
         ))}
       </div>
       {hook.line2 && (
-        <div style={{ marginTop: 14, fontWeight: 700, fontSize: 50, ...outline }}>{hook.line2}</div>
+        <div style={{ marginTop: 14, fontWeight: 700, fontSize: Math.round(size * 0.72), ...outline }}>{hook.line2}</div>
       )}
     </div>
   );

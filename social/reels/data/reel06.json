@@ -16,25 +16,18 @@
   },
   "clips": [
     {
-      "src": "reel06/c1620.mp4",
-      "dur": 2.4,
+      "src": "reel06/c1621.mp4",
+      "dur": 5.4,
       "zoom": [
         1.0,
-        1.06
-      ]
-    },
-    {
-      "src": "reel06/c1498.mp4",
-      "dur": 2.9,
-      "zoom": [
-        1.0,
-        1.08
-      ]
+        1.42
+      ],
+      "origin": "49% 42%"
     }
   ],
   "rose": {
     "from": 4.9,
-    "to": 26.9,
+    "to": 27.6,
     "stages": [
       {
         "at": 9.3,
@@ -58,13 +51,18 @@
       }
     ]
   },
-  "endAt": 27.9,
+  "endAt": 28.5,
   "endDur": 3.6,
   "endBg": "brand/endbg.jpg",
   "outro": {
-    "src": "reel06/c1498.mp4",
-    "from": 1.8,
-    "dur": 1.1,
-    "at": 26.85
+    "src": "reel06/c1621.mp4",
+    "from": 5.6,
+    "dur": 1.0,
+    "at": 27.55,
+    "zoom": [
+      1.4,
+      1.45
+    ],
+    "origin": "38% 44%"
   }
 }
