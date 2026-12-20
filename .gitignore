@@ -52,3 +52,6 @@ mockups/
 # local dev content storage
 .data/
 deno.lock
+
+# social scratch (contact sheets, variants)
+/social/work/

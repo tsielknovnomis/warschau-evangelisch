@@ -90,14 +90,14 @@ In unserer WhatsApp-Gruppe erfährst du es immer zuerst — dazu Änderungen, Ei
 
 ---
 
-## Post 4 — Unser Pfarrer
-*Tag 42 · ⚠️ Satz aus dem Interview einsetzen*
+## Post 4 — Vertraute Lieder
+*Tag 42*
 
 **Instagram:**
 ```
-Darf ich vorstellen: Adam Bujok, unser Pfarrer. 🙌
-„[Ein Satz aus seinem Interview — wörtlich, mit seinem Okay.]“
-Am Sonntag kannst du ihn persönlich kennenlernen.
+Vertraute Lieder — auf Deutsch. 🎶
+Gesangbuch und Liedblatt liegen für dich bereit. Du musst nichts mitbringen — nur dich selbst.
+Und wer nicht singen mag, hört einfach zu.
 
 ⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
 💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
@@ -107,9 +107,9 @@ Am Sonntag kannst du ihn persönlich kennenlernen.
 
 **Facebook:**
 ```
-Darf ich vorstellen: Adam Bujok, unser Pfarrer. 🙌
-„[Ein Satz aus seinem Interview — wörtlich, mit seinem Okay.]“
-Am Sonntag kannst du ihn persönlich kennenlernen.
+Vertraute Lieder — auf Deutsch. 🎶
+Gesangbuch und Liedblatt liegen für dich bereit. Du musst nichts mitbringen — nur dich selbst.
+Und wer nicht singen mag, hört einfach zu.
 
 ⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
 💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8

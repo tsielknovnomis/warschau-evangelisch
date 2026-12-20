@@ -1,0 +1,42 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+  body { margin:0; }
+  .b { position:relative; overflow:hidden; background:var(--bg); font-family:"Spectral",serif; color:var(--ink); }
+  .photo { position:absolute; right:0; top:0; height:100%; object-fit:cover; object-position:50% 42%;
+           -webkit-mask-image:linear-gradient(to right,transparent,#000 75%); mask-image:linear-gradient(to right,transparent,#000 75%); }
+  .orn { position:absolute; opacity:.07; }
+  .safe { position:absolute; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; }
+  .t { font-family:"Fraunces",serif; font-weight:500; line-height:1; color:var(--aubergine); letter-spacing:-.01em; }
+  .t em { color:var(--gold-deep); }
+  .k { font-weight:600; letter-spacing:.2em; text-transform:uppercase; color:var(--gold-deep); }
+  .r { color:var(--ink); opacity:.85; }
+
+  /* YouTube 2560×1440 — only the centre 1546×423 is visible on every device */
+  .youtube { width:2560px; height:1440px; }
+  .youtube .photo { width:960px; }
+  .youtube .orn { left:-260px; top:-200px; width:1100px; }
+  .youtube .safe { left:507px; top:508px; width:1546px; height:423px; }
+  .youtube .safe img { width:84px; height:84px; }
+  .youtube .t { font-size:104px; margin-top:20px; } .youtube .k { font-size:29px; margin-top:24px; } .youtube .r { font-size:31px; margin-top:14px; }
+
+  /* X header 1500×500 — profile picture covers the lower left, top/bottom ~60 px can be cropped */
+  .x { width:1500px; height:500px; }
+  .x .photo { width:440px; }
+  .x .orn { left:-120px; top:-110px; width:460px; }
+  .x .safe { left:250px; top:60px; width:800px; height:380px; }
+  .x .safe img { width:64px; height:64px; }
+  .x .t { font-size:68px; margin-top:16px; } .x .k { font-size:21px; margin-top:18px; } .x .r { font-size:23px; margin-top:10px; }
+</style></head><body>
+<!-- Channel banners. Usage: banner.html?p=youtube (2560×1440) or ?p=x (1500×500). -->
+<div class="b" id="b">
+  <img class="orn" src="lutherrose.png" alt="">
+  <img class="photo" src="fotos/F9.jpg" alt="">
+  <div class="safe">
+    <img src="lutherrose.png" alt="">
+    <div class="t">Evangelisch <em>in Warschau</em></div>
+    <div class="k">Gottesdienst auf Deutsch</div>
+    <div class="r">jeden 2. und 4. Sonntag · 09:30 Uhr · ul. Miodowa 21</div>
+  </div>
+</div>
+<script>document.getElementById("b").classList.add(new URLSearchParams(location.search).get("p") || "youtube");</script>
+</body></html>

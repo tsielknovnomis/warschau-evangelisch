@@ -1,0 +1,53 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+  .tile.story { padding:0; }
+  .ph { position:absolute; inset:0; }
+  .ph img { width:100%; height:100%; object-fit:cover; display:block; }
+  .shade { position:absolute; inset:0; background:
+    linear-gradient(to bottom, rgba(54,1,58,.55) 0%, rgba(54,1,58,0) 22%),
+    linear-gradient(to top, rgba(54,1,58,.96) 0%, rgba(54,1,58,.8) 30%, rgba(54,1,58,0) 58%); }
+  .chip { position:absolute; top:230px; left:84px; display:flex; align-items:center; gap:14px; background:rgba(250,248,243,.93); border-radius:999px; padding:12px 30px 12px 14px; }
+  .chip img { width:48px; height:48px; }
+  .chip span { font-size:23px; font-weight:600; letter-spacing:.18em; text-transform:uppercase; color:var(--gold-deep); }
+  .text { position:absolute; left:96px; right:96px; bottom:260px; color:#faf8f3; }
+  h1.display { color:#faf8f3; font-size:92px; }
+  .accent { color:var(--gold-soft); }
+  .lead { color:#efe6da; opacity:1; font-size:38px; margin-top:26px; }
+  .steps { margin-top:34px; display:flex; flex-direction:column; gap:20px; font-size:36px; color:#efe6da; }
+  .steps b { display:inline-block; width:54px; font-family:"Fraunces"; font-weight:500; color:var(--gold-soft); }
+  blockquote { font-family:"Fraunces"; font-size:62px; font-style:italic; font-weight:450; line-height:1.28; }
+  figcaption { margin-top:26px; font-size:30px; letter-spacing:.08em; color:var(--gold-soft); }
+  .cta { margin-top:40px; font-size:25px; font-weight:600; letter-spacing:.2em; text-transform:uppercase; color:var(--gold-soft); }
+</style></head><body>
+<!-- Photo stories (1080×1920). Usage: story-foto.html?story=<n>. Photos: templates/fotos/<F#>.jpg.
+     Top and bottom ~220 px stay free for the Instagram UI. -->
+<div class="tile story" id="tile"></div>
+<script>
+const STORIES = {
+  1: { foto: "F13", kicker: "Gottesdienst auf Deutsch", h: 'Jeden 2. und 4. <span class="accent">Sonntag.</span>',
+       t: "09:30 Uhr · ul. Miodowa 21, 2. Stock<br>Danach Kaffee und Gespräche.", cta: "Termine · Link im Profil" },
+  2: { foto: "F12", kicker: "Wort für die Woche", pos: "60% 50%",
+       q: "„Denn wo zwei oder drei versammelt sind in meinem Namen, da bin ich mitten unter ihnen.“", c: "Matthäus 18,20" },
+  3: { foto: "F15", kicker: "So findest du uns", h: 'Der Weg <span class="accent">zu uns.</span>',
+       steps: ["Lutherisches Zentrum, ul. Miodowa 21", "Eingang auf der Rückseite — über die ul. Leona Schillera", "2. Stock, Synodalsaal"] },
+  4: { foto: "F2", kicker: "Nach dem Gottesdienst", pos: "50% 100%", h: 'Bleib noch auf einen <span class="accent">Kaffee.</span>',
+       t: "Hier kommt man ins Gespräch — auch wenn du zum ersten Mal da bist." },
+  5: { foto: "F11", kicker: "Ankommen", h: 'Neu in Warschau?<br><span class="accent">Du bist nicht allein.</span>',
+       t: "Bei uns triffst du Menschen, die deine Sprache sprechen.", cta: "Schreib uns · Link im Profil" },
+  6: { foto: "F5", kicker: "Bleib dabei", pos: "52% 50%", h: 'Wann wir uns das nächste Mal <span class="accent">treffen?</span>',
+       t: "Das steht zuerst in unserer WhatsApp-Gruppe.", cta: "WhatsApp-Gruppe · Link im Profil" },
+};
+const p = STORIES[new URLSearchParams(location.search).get("story")];
+let c;
+if (p.q) c = `<figure><blockquote>${p.q}</blockquote><figcaption>${p.c}</figcaption></figure>`;
+else {
+  c = `<h1 class="display">${p.h}</h1>`;
+  if (p.t) c += `<p class="lead">${p.t}</p>`;
+  if (p.steps) c += `<div class="steps">${p.steps.map((s, i) => `<p><b>${i + 1}</b>${s}</p>`).join("")}</div>`;
+  if (p.cta) c += `<p class="cta">${p.cta}</p>`;
+}
+document.getElementById("tile").innerHTML =
+  `<div class="ph"><img src="fotos/${p.foto}.jpg" style="object-position:${p.pos || "50% 50%"}"></div><div class="shade"></div>
+   <div class="chip"><img src="lutherrose.png" alt=""><span>${p.kicker}</span></div><div class="text">${c}</div>`;
+</script>
+</body></html>

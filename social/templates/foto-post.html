@@ -65,32 +65,33 @@ const POSTS = {
        h: 'Wann wir uns das nächste Mal <span class="accent">treffen?</span>',
        t: "Das erfährst du zuerst in unserer <strong style='color:var(--gold-soft)'>WhatsApp-Gruppe</strong> — Link im Profil.",
        qr: true },
-  6: { layout: "split left", foto: "F6", hint: "F6 — Fassade Lutherisches Zentrum, Miodowa 21",
+  6: { layout: "band", foto: "F6", pos: "50% 60%", hint: "F6 — Fassade Lutherisches Zentrum, Miodowa 21",
        kicker: "Wusstest du?",
-       h: 'Deutsche Gottesdienste in Warschau — <span class="accent">seit den 1980ern.</span>',
+       h: 'Deutsche Gottesdienste<br>in Warschau —<br><span class="accent">seit den 1980ern.</span>',
        t: "2011 wurde unsere Gemeinde neu gegründet, seit 2015 sind wir ein eingetragener Verein — unter dem Dach der Evangelisch-Augsburgischen Kirche in Polen." },
-  7: { layout: "frame", foto: "F2", hint: "F2 — Kaffeetisch mit Menschen im Gespräch",
+  7: { layout: "frame", foto: "F2", pos: "50% 62%", hint: "F2 — Kaffeetisch mit Menschen im Gespräch",
        kicker: "Rückblick",
        h: 'Danke für diesen <span class="accent">Sonntag.</span>',
        t: "Vertraute Lieder, ein gutes Wort und danach lange Gespräche beim Kaffee. Schön, dass ihr da wart!" },
-  8: { layout: "split right", foto: "F7", hint: "F7 — offene Bibel, ganz nah",
+  8: { layout: "split right", foto: "F7", pos: "40% 50%", hint: "F7 — offene Bibel, ganz nah",
        kicker: "Zum Nachdenken",
        quote: "„Ein Christenmensch ist ein freier Herr über alle Dinge und niemand untertan.<br><br>Ein Christenmensch ist ein dienstbarer Knecht aller Dinge und jedermann untertan.“",
        cite: "Martin Luther, 1520" },
-  2: { layout: "band", foto: "F11", hint: "F11 — Straßenszene ganz in der Nähe (Plac Zamkowy / Miodowa)",
+  2: { layout: "band", foto: "F11", pos: "50% 55%", hint: "F11 — Straßenszene ganz in der Nähe (Plac Zamkowy / Miodowa)",
        kicker: "Ankommen",
-       h: 'Neu in Warschau? <span class="accent">Du bist nicht allein.</span>',
+       h: 'Neu in Warschau?<br><span class="accent">Du bist nicht allein.</span>',
        t: "Bei uns triffst du Menschen, die deine Sprache sprechen — und die wissen, wie sich Ankommen anfühlt." },
-  4: { layout: "person", foto: "F3", hint: "F3 — Porträt Pfarrer Bujok (hochkant)",
-       kicker: "Wir stellen vor", name: "Adam Bujok", role: "Pfarrer",
-       say: "„[Ein Satz aus seinem Interview — wörtlich, mit seinem Okay]“" },
-  5: { layout: "mid", foto: "F9", hint: "F9 — Altar mit brennenden Kerzen",
+  4: { layout: "split left", foto: "F3", pos: "22% 50%", hint: "F3 — Gesangbuch und Liedblatt auf einem Stuhl",
+       kicker: "Im Gottesdienst",
+       h: 'Vertraute Lieder — <span class="accent">auf Deutsch.</span>',
+       t: "Gesangbuch und Liedblatt liegen für dich bereit. Du musst nichts mitbringen — nur dich selbst." },
+  5: { layout: "mid", foto: "F9", pos: "50% 45%", hint: "F9 — Altar mit brennenden Kerzen",
        kicker: "Wort für die Woche",
        quote: "„Denn wo zwei oder drei versammelt sind in meinem Namen, da bin ich mitten unter ihnen.“",
        cite: "Matthäus 18,20" },
   9: { layout: "fullchip", foto: "F10", hint: "F10 — Dreifaltigkeitskirche am pl. Małachowskiego (optional)",
        kicker: "Evangelisch in Warschau" },
-  10: { layout: "band", foto: "F8", hint: "F8 — Eingangstür auf der Rückseite mit Schild",
+  10: { layout: "full", foto: "F13", hint: "F13 — leerer Saal, Blick zum Altar",
        kicker: "Gottesdienst auf Deutsch",
        h: 'Jeden 2. und 4. <span class="accent">Sonntag.</span>',
        facts: ["🕘&ensp;09:30 Uhr", "📍&ensp;ul. Miodowa 21, 2. Stock", "🚪&ensp;Eingang über die ul. Leona Schillera"] },
@@ -143,7 +144,7 @@ if (p.layout === "fullchip") {
 
 const ph = document.getElementById("ph");
 const img = new Image();
-img.onload = () => ph.appendChild(img);
+img.onload = () => { if (p.pos) img.style.objectPosition = p.pos; ph.appendChild(img); };
 img.onerror = () => { ph.innerHTML = `<div class="placeholder"><span class="hint">Foto ${p.hint}</span></div>`; };
 img.src = `fotos/${p.foto}.jpg`;
 </script>
