@@ -94,5 +94,12 @@
   ],
   "endAt": 24.7,
   "endDur": 3.6,
-  "endBg": "brand/endbg.jpg"
+  "endBg": "brand/endbg.jpg",
+  "voices": [
+    {
+      "audio": "reel05/amb.wav",
+      "at": 2.2,
+      "dur": 22.5
+    }
+  ]
 }
