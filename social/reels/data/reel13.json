@@ -2,24 +2,77 @@
   "audio": "reel13/vo.wav",
   "voAt": 0.5,
   "hook": {
-    "line1": [{ "t": "Ein Wort für" }, { "t": "Warschau", "hl": true }],
+    "line1": [
+      {
+        "t": "Kannst du das"
+      },
+      {
+        "t": "aussprechen?",
+        "hl": true
+      }
+    ],
+    "line2": "Das wichtigste Wort in Warschau",
     "until": 3.5
   },
   "clips": [
-    { "src": "reel13/c1549.mp4", "dur": 1.9 },
-    { "src": "reel13/c1482.mp4", "dur": 1.8 },
-    { "src": "reel13/c1547.mp4", "dur": 3.0 },
-    { "src": "reel13/c1550.mp4", "dur": 1.8 },
-    { "src": "reel13/c1542.mp4", "dur": 1.5 },
-    { "src": "reel13/c1545.mp4", "dur": 1.5 },
-    { "src": "reel13/c1503.mp4", "dur": 2.4 },
-    { "src": "reel13/c1496.mp4", "dur": 1.5, "zoom": [1.0, 1.06] },
-    { "src": "reel13/c1627.mp4", "dur": 2.3 },
-    { "src": "reel13/c1508.mp4", "dur": 1.6 }
+    {
+      "src": "reel13/c1549.mp4",
+      "dur": 1.9
+    },
+    {
+      "src": "reel13/c1482.mp4",
+      "dur": 1.8
+    },
+    {
+      "src": "reel13/c1547.mp4",
+      "dur": 3.0
+    },
+    {
+      "src": "reel13/c1550.mp4",
+      "dur": 1.8
+    },
+    {
+      "src": "reel13/c1542.mp4",
+      "dur": 1.5
+    },
+    {
+      "src": "reel13/c1545.mp4",
+      "dur": 1.5
+    },
+    {
+      "src": "reel13/c1503.mp4",
+      "dur": 2.4
+    },
+    {
+      "src": "reel13/c1496.mp4",
+      "dur": 1.5,
+      "zoom": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "src": "reel13/c1627.mp4",
+      "dur": 2.3
+    },
+    {
+      "src": "reel13/c1508.mp4",
+      "dur": 1.6
+    }
   ],
   "texts": [
-    { "t": "Dziękuję", "from": 3.65, "to": 7.6, "kind": "big" },
-    { "t": "sprich: dschjen-KU-je · = Danke", "from": 3.8, "to": 7.6, "kind": "sub" }
+    {
+      "t": "Dziękuję",
+      "from": 3.65,
+      "to": 7.6,
+      "kind": "big"
+    },
+    {
+      "t": "sprich: dschjen-KU-je · = Danke",
+      "from": 3.8,
+      "to": 7.6,
+      "kind": "sub"
+    }
   ],
   "endAt": 19.3,
   "endDur": 3.6,

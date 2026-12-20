@@ -16,33 +16,62 @@
       "t": "Sonntag, 9:30.",
       "from": 0.4,
       "to": 3.8,
-      "kind": "title"
+      "kind": "box"
     },
     {
       "t": "ul. Miodowa 21.",
       "from": 9.2,
       "to": 12.8,
-      "kind": "title"
+      "kind": "box"
     },
     {
       "t": "Komm, wie du bist.",
       "from": 17.6,
       "to": 21.6,
-      "kind": "title"
+      "kind": "box"
     }
   ],
   "clips": [
     {
       "src": "reel11/c1499.mp4",
-      "dur": 2.8,
+      "from": 0,
+      "dur": 1.4,
       "zoom": [
         1.0,
-        1.06
+        1.05
+      ]
+    },
+    {
+      "src": "reel10/c1495.mp4",
+      "from": 0.3,
+      "dur": 0.9,
+      "zoom": [
+        1.05,
+        1.0
+      ]
+    },
+    {
+      "src": "reel12/c1610.mp4",
+      "from": 0.5,
+      "dur": 0.9,
+      "zoom": [
+        1.0,
+        1.05
       ]
     },
     {
       "src": "reel11/c1588.mp4",
-      "dur": 3.6,
+      "from": 0.5,
+      "dur": 1.2,
+      "zoom": [
+        1.05,
+        1.0
+      ]
+    },
+    {
+      "src": "reel03/c1507.mp4",
+      "from": 0.3,
+      "dur": 0.9,
       "zoom": [
         1.0,
         1.05
@@ -50,31 +79,138 @@
     },
     {
       "src": "reel11/c1609.mp4",
-      "dur": 2.6
-    },
-    {
-      "src": "reel11/c1495.mp4",
-      "dur": 2.0
-    },
-    {
-      "src": "reel11/c1510.mp4",
-      "dur": 2.2
-    },
-    {
-      "src": "reel11/c1503.mp4",
-      "dur": 2.2
-    },
-    {
-      "src": "reel11/c1622.mp4",
-      "dur": 3.6,
+      "from": 0.4,
+      "dur": 1.1,
       "zoom": [
-        1.0,
-        1.06
+        1.05,
+        1.0
       ]
     },
     {
-      "src": "reel11/c1627.mp4",
-      "dur": 2.8
+      "src": "reel03/c1620.mp4",
+      "from": 0,
+      "dur": 1.4,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel11/c1503.mp4",
+      "from": 0,
+      "dur": 1.5,
+      "zoom": [
+        1.05,
+        1.0
+      ]
+    },
+    {
+      "src": "reel13/c1508.mp4",
+      "from": 0.2,
+      "dur": 0.9,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel03/c1591.mp4",
+      "from": 0.3,
+      "dur": 1.0,
+      "zoom": [
+        1.05,
+        1.0
+      ]
+    },
+    {
+      "src": "reel11/c1622.mp4",
+      "from": 0.5,
+      "dur": 1.4,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel04/c1614.mp4",
+      "from": 0.5,
+      "dur": 1.0,
+      "zoom": [
+        1.05,
+        1.0
+      ]
+    },
+    {
+      "src": "reel07/c1506.mp4",
+      "from": 0.5,
+      "dur": 1.0,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel12/c1496.mp4",
+      "from": 0.2,
+      "dur": 0.9,
+      "zoom": [
+        1.05,
+        1.0
+      ]
+    },
+    {
+      "src": "reel11/c1510.mp4",
+      "from": 0.3,
+      "dur": 1.1,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel05/c1513.mp4",
+      "from": 0.2,
+      "dur": 0.9,
+      "zoom": [
+        1.05,
+        1.0
+      ]
+    },
+    {
+      "src": "reel05/c1627c.mp4",
+      "from": 0.2,
+      "dur": 1.0,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel05/c1625b.mp4",
+      "from": 0.3,
+      "dur": 1.1,
+      "zoom": [
+        1.05,
+        1.0
+      ]
+    },
+    {
+      "src": "reel09/c1630.mp4",
+      "from": 0.5,
+      "dur": 1.2,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel01/c1502.mp4",
+      "from": 0.3,
+      "dur": 1.0,
+      "zoom": [
+        1.05,
+        1.0
+      ]
     }
   ],
   "endAt": 21.8,

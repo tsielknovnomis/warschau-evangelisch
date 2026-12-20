@@ -4,23 +4,17 @@
   "hook": {
     "line1": [
       {
-        "t": "Bevor du"
+        "t": "Das siehst du"
       },
       {
-        "t": "kommst",
+        "t": "sonst nie",
         "hl": true
       }
     ],
-    "line2": "ist schon einiges passiert.",
+    "line2": "30 Minuten vor dem Gottesdienst",
     "until": 4.5
   },
   "texts": [
-    {
-      "t": "Sonntag, kurz vor halb zehn",
-      "from": 4.7,
-      "to": 8.0,
-      "kind": "title"
-    },
     {
       "t": "Jetzt fehlst nur noch du.",
       "from": 18.4,

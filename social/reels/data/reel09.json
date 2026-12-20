@@ -41,7 +41,7 @@
     },
     {
       "src": "reel09/c1632.mp4",
-      "dur": 11.2
+      "dur": 9.333
     },
     {
       "src": "reel09/c1629.mp4",
@@ -56,18 +56,18 @@
     {
       "audio": "reel09/s1632.wav",
       "at": 8.4,
-      "dur": 11.2,
+      "dur": 9.333,
       "wordsFile": "reel09/w1632.json"
     },
     {
       "audio": "reel09/s1629.wav",
-      "at": 19.6,
+      "at": 17.733,
       "dur": 13.0,
       "wordsFile": "reel09/w1629.json"
     },
     {
       "audio": "reel09/s1628.wav",
-      "at": 32.6,
+      "at": 30.733,
       "dur": 12.4,
       "wordsFile": "reel09/w1628.json"
     }
@@ -76,7 +76,7 @@
     {
       "t": "Warum bist du im Vorstand?",
       "from": 8.5,
-      "to": 19.5,
+      "to": 17.633,
       "kind": "question"
     },
     {
@@ -87,30 +87,30 @@
     },
     {
       "t": "Warum bist du im Vorstand?",
-      "from": 19.7,
-      "to": 32.5,
+      "from": 17.833,
+      "to": 30.633,
       "kind": "question"
     },
     {
       "t": "Jens · Vorstand",
-      "from": 19.8,
-      "to": 22.8,
+      "from": 17.933,
+      "to": 20.933,
       "kind": "tag"
     },
     {
       "t": "Warum bist du im Vorstand?",
-      "from": 32.7,
-      "to": 44.9,
+      "from": 30.833,
+      "to": 43.033,
       "kind": "question"
     },
     {
       "t": "Simon · Vorstand",
-      "from": 32.8,
-      "to": 35.8,
+      "from": 30.933,
+      "to": 33.933,
       "kind": "tag"
     }
   ],
-  "endAt": 45.0,
+  "endAt": 43.133,
   "endDur": 3.6,
   "endBg": "brand/endbg.jpg"
 }

@@ -24,7 +24,7 @@ export type Voice = {
 };
 
 /** Text in the picture. title = top line, tag = name pill, big = one large word, sub = line under it. */
-export type TextCard = { t: string; from: number; to: number; kind?: "title" | "tag" | "big" | "sub" | "question" };
+export type TextCard = { t: string; from: number; to: number; kind?: "title" | "tag" | "big" | "sub" | "question" | "box" };
 
 /** Animated site plan; keys are [second, progress 0..1] pairs for the walking dot; shrinkAt = second at which the full map becomes the small card, growAt = second at which it fills the frame again. */
 export type RouteMapProps = { from: number; to: number; mode?: "full" | "pip"; keys?: [number, number][]; shrinkAt?: number; growAt?: number };
