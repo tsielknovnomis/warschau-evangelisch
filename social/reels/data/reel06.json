@@ -1,0 +1,68 @@
+{
+  "audio": "reel06/vo.wav",
+  "voAt": 0.3,
+  "hook": {
+    "line1": [
+      {
+        "t": "Kennst du dieses"
+      },
+      {
+        "t": "Zeichen?",
+        "hl": true
+      }
+    ],
+    "line2": "Es hängt bei uns im Saal.",
+    "until": 4.6
+  },
+  "clips": [
+    {
+      "src": "reel06/c1621.mp4",
+      "dur": 5.4,
+      "zoom": [
+        1.0,
+        1.42
+      ],
+      "origin": "49% 42%"
+    }
+  ],
+  "rose": {
+    "from": 4.9,
+    "to": 27.6,
+    "stages": [
+      {
+        "at": 9.3,
+        "label": "Kreuz"
+      },
+      {
+        "at": 13.6,
+        "label": "Herz"
+      },
+      {
+        "at": 17.8,
+        "label": "Rose"
+      },
+      {
+        "at": 21.0,
+        "label": "Himmel"
+      },
+      {
+        "at": 23.2,
+        "label": "Ewigkeit"
+      }
+    ]
+  },
+  "endAt": 28.5,
+  "endDur": 3.6,
+  "endBg": "brand/endbg.jpg",
+  "outro": {
+    "src": "reel06/c1621.mp4",
+    "from": 5.6,
+    "dur": 1.0,
+    "at": 27.55,
+    "zoom": [
+      1.4,
+      1.45
+    ],
+    "origin": "38% 44%"
+  }
+}

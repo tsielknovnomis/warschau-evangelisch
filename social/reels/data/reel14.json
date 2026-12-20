@@ -1,0 +1,21 @@
+{
+  "audio": "reel14/vo.wav",
+  "voAt": 0.6,
+  "hook": {
+    "line1": [{ "t": "Advent", "hl": true }, { "t": "bei uns" }],
+    "until": 2.4
+  },
+  "clips": [
+    { "src": "reel14/c1550.mp4", "dur": 1.7 },
+    { "src": "reel14/c1588.mp4", "dur": 1.8 },
+    { "src": "reel14/c1620.mp4", "dur": 1.6 },
+    { "src": "reel14/c1556.mp4", "dur": 1.7, "zoom": [1.0, 1.05] },
+    { "src": "reel14/c1622.mp4", "dur": 1.6, "zoom": [1.0, 1.05] },
+    { "src": "reel14/c1549.mp4", "dur": 1.7 },
+    { "src": "reel14/c1627a.mp4", "dur": 1.3 },
+    { "src": "reel14/c1625.mp4", "dur": 2.6 }
+  ],
+  "endAt": 14.0,
+  "endDur": 3.6,
+  "endBg": "brand/endbg.jpg"
+}

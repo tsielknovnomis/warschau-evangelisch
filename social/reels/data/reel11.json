@@ -1,0 +1,231 @@
+{
+  "audio": "",
+  "voAt": 0.5,
+  "hook": {
+    "line1": [],
+    "until": 1
+  },
+  "voices": [
+    {
+      "audio": "reel11/gesang.wav",
+      "at": 0
+    }
+  ],
+  "texts": [
+    {
+      "t": "Jeden 2. und 4. Sonntag · 9:30 Uhr",
+      "label": "WANN",
+      "from": 3.0,
+      "to": 8.6,
+      "kind": "line"
+    },
+    {
+      "t": "ul. Miodowa 21 · 2. Stock",
+      "label": "WO",
+      "from": 9.0,
+      "to": 14.4,
+      "kind": "line"
+    },
+    {
+      "t": "Auf Deutsch. Komm, wie du bist.",
+      "label": "WIE",
+      "from": 14.8,
+      "to": 21.5,
+      "kind": "line"
+    }
+  ],
+  "clips": [
+    {
+      "src": "reel11/c1499.mp4",
+      "from": 0,
+      "dur": 1.4,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel10/c1495.mp4",
+      "from": 0.3,
+      "dur": 0.9,
+      "zoom": [
+        1.05,
+        1.0
+      ]
+    },
+    {
+      "src": "reel12/c1610.mp4",
+      "from": 0.5,
+      "dur": 0.9,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel11/c1588.mp4",
+      "from": 0.5,
+      "dur": 1.2,
+      "zoom": [
+        1.05,
+        1.0
+      ]
+    },
+    {
+      "src": "reel03/c1507.mp4",
+      "from": 0.3,
+      "dur": 0.9,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel11/c1609.mp4",
+      "from": 0.4,
+      "dur": 1.1,
+      "zoom": [
+        1.05,
+        1.0
+      ]
+    },
+    {
+      "src": "reel03/c1620.mp4",
+      "from": 0,
+      "dur": 1.4,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel11/c1503.mp4",
+      "from": 0,
+      "dur": 1.5,
+      "zoom": [
+        1.05,
+        1.0
+      ]
+    },
+    {
+      "src": "reel13/c1508.mp4",
+      "from": 0.2,
+      "dur": 0.9,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel03/c1591.mp4",
+      "from": 0.3,
+      "dur": 1.0,
+      "zoom": [
+        1.05,
+        1.0
+      ]
+    },
+    {
+      "src": "reel11/c1622.mp4",
+      "from": 0.5,
+      "dur": 1.4,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel04/c1614.mp4",
+      "from": 0.5,
+      "dur": 1.0,
+      "zoom": [
+        1.05,
+        1.0
+      ]
+    },
+    {
+      "src": "reel07/c1506.mp4",
+      "from": 0.5,
+      "dur": 1.0,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel12/c1496.mp4",
+      "from": 0.2,
+      "dur": 0.9,
+      "zoom": [
+        1.05,
+        1.0
+      ]
+    },
+    {
+      "src": "reel11/c1510.mp4",
+      "from": 0.3,
+      "dur": 1.1,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel05/c1513.mp4",
+      "from": 0.2,
+      "dur": 0.9,
+      "zoom": [
+        1.05,
+        1.0
+      ]
+    },
+    {
+      "src": "reel05/c1627c.mp4",
+      "from": 0.2,
+      "dur": 1.0,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel05/c1625b.mp4",
+      "from": 0.3,
+      "dur": 1.1,
+      "zoom": [
+        1.05,
+        1.0
+      ]
+    },
+    {
+      "src": "reel09/c1630.mp4",
+      "from": 0.5,
+      "dur": 1.2,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel01/c1502.mp4",
+      "from": 0.3,
+      "dur": 1.0,
+      "zoom": [
+        1.05,
+        1.0
+      ]
+    }
+  ],
+  "endAt": 21.8,
+  "endDur": 3.6,
+  "endBg": "brand/endbg.jpg",
+  "titleCard": {
+    "until": 2.6,
+    "lines": [
+      "Deutscher",
+      "Gottesdienst",
+      "in Warschau"
+    ],
+    "sub": "Evangelisch · auf Deutsch"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "audio": "reel01/vo.wav",
+  "voAt": 0.55,
+  "hook": {
+    "line1": [
+      {
+        "t": "Kirche auf"
+      },
+      {
+        "t": "Deutsch",
+        "hl": true
+      }
+    ],
+    "line2": "in Warschau?",
+    "until": 4.8
+  },
+  "clips": [
+    {
+      "src": "reel01/c1490.mp4",
+      "dur": 2.0,
+      "zoom": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "src": "reel01/c1490b.mp4",
+      "dur": 0.8
+    },
+    {
+      "src": "reel01/c1484.mp4",
+      "dur": 2.2,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel01/c1501.mp4",
+      "dur": 2.4,
+      "zoom": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "src": "reel01/c1502.mp4",
+      "dur": 1.7
+    },
+    {
+      "src": "reel01/c1617.mp4",
+      "dur": 1.5
+    },
+    {
+      "src": "reel01/c1615.mp4",
+      "dur": 2.7
+    },
+    {
+      "src": "reel01/c1621.mp4",
+      "dur": 2.4,
+      "zoom": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "src": "reel01/c1627.mp4",
+      "dur": 1.8
+    },
+    {
+      "src": "reel01/c1618.mp4",
+      "dur": 2.4
+    },
+    {
+      "src": "reel01/c1588.mp4",
+      "dur": 3.6,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    }
+  ],
+  "endAt": 23.5,
+  "endDur": 3.6,
+  "endBg": "brand/endbg.jpg"
+}

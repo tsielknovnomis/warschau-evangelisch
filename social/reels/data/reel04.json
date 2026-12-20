@@ -1,0 +1,67 @@
+{
+  "audio": "reel04/vo.wav",
+  "voAt": 2.4,
+  "hook": {
+    "line1": [
+      {
+        "t": "Unser"
+      },
+      {
+        "t": "Pfarrer",
+        "hl": true
+      }
+    ],
+    "line2": "Kennst du ihn schon?",
+    "until": 4.6
+  },
+  "texts": [
+    {
+      "t": "Pfarrer Adam Bujok",
+      "from": 2.9,
+      "to": 6.2,
+      "kind": "tag"
+    }
+  ],
+  "clips": [
+    {
+      "src": "reel04/c1613.mp4",
+      "dur": 2.9,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel04/c1614.mp4",
+      "dur": 3.3,
+      "zoom": [
+        1.0,
+        1.04
+      ]
+    },
+    {
+      "src": "reel04/c1620.mp4",
+      "dur": 3.0
+    },
+    {
+      "src": "reel04/c1618.mp4",
+      "dur": 2.9,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel04/c1626.mp4",
+      "dur": 2.6,
+      "zoom": [
+        1.0,
+        1.04
+      ],
+      "from": 0.6
+    }
+  ],
+  "endAt": 14.7,
+  "endDur": 3.6,
+  "endBg": "brand/endbg.jpg"
+}

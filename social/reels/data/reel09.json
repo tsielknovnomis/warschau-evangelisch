@@ -1,0 +1,116 @@
+{
+  "audio": "reel09/vo.wav",
+  "voAt": 0.3,
+  "hook": {
+    "line1": [
+      {
+        "t": "Unser"
+      },
+      {
+        "t": "Vorstand",
+        "hl": true
+      }
+    ],
+    "line2": "Wer hinter der Gemeinde steht",
+    "until": 8.4
+  },
+  "clips": [
+    {
+      "src": "reel09/c1625.mp4",
+      "dur": 2.8,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel09/c1626.mp4",
+      "dur": 2.8,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel09/c1630.mp4",
+      "dur": 2.8,
+      "zoom": [
+        1.0,
+        1.04
+      ]
+    },
+    {
+      "src": "reel09/c1632.mp4",
+      "dur": 9.333
+    },
+    {
+      "src": "reel09/c1629.mp4",
+      "dur": 13.0
+    },
+    {
+      "src": "reel09/c1628.mp4",
+      "dur": 12.4
+    }
+  ],
+  "voices": [
+    {
+      "audio": "reel09/s1632.wav",
+      "at": 8.4,
+      "dur": 9.333,
+      "wordsFile": "reel09/w1632.json"
+    },
+    {
+      "audio": "reel09/s1629.wav",
+      "at": 17.733,
+      "dur": 13.0,
+      "wordsFile": "reel09/w1629.json"
+    },
+    {
+      "audio": "reel09/s1628.wav",
+      "at": 30.733,
+      "dur": 12.4,
+      "wordsFile": "reel09/w1628.json"
+    }
+  ],
+  "texts": [
+    {
+      "t": "Warum bist du im Vorstand?",
+      "from": 8.5,
+      "to": 17.633,
+      "kind": "question"
+    },
+    {
+      "t": "Jürgen · Vorstand",
+      "from": 8.6,
+      "to": 11.6,
+      "kind": "tag"
+    },
+    {
+      "t": "Warum bist du im Vorstand?",
+      "from": 17.833,
+      "to": 30.633,
+      "kind": "question"
+    },
+    {
+      "t": "Jens · Vorstand",
+      "from": 17.933,
+      "to": 20.933,
+      "kind": "tag"
+    },
+    {
+      "t": "Warum bist du im Vorstand?",
+      "from": 30.833,
+      "to": 43.033,
+      "kind": "question"
+    },
+    {
+      "t": "Simon · Vorstand",
+      "from": 30.933,
+      "to": 33.933,
+      "kind": "tag"
+    }
+  ],
+  "endAt": 43.133,
+  "endDur": 3.6,
+  "endBg": "brand/endbg.jpg"
+}
