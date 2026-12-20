@@ -10,7 +10,7 @@ Format 1080 × 1350 (4:5). Ein Feedpost alle 2 Wochen, montags 18:00 (Tag laut `
 |---|---|---|---|---|
 | 1 | 0 | Schön, dass du hier bist | Vollbild, Text auf dem Foto | F1 — Saal mit Menschen, von hinten |
 | 2 | 14 | Neu in Warschau? | Fotoband oben | F11 — Straßenszene in der Nähe |
-| 3 | 28 | Wann ist der nächste Gottesdienst? | dunkel mit Foto-Fenster + QR | F5 — Hand mit Handy im Saal |
+| 3 | 28 | Wann ist der nächste Gottesdienst? | dunkel mit Foto-Fenster + QR | F5 — Gottesdienst, Blick von hinten zum Altar |
 | 4 | 42 | Lieder, die du kennst | Foto links, Text rechts | F3 — Gesangbuch und Liedblatt auf einem Stuhl |
 | 5 | 56 | Wort für die Woche | Foto in der Mitte + Bibelvers | F9 — Altar mit brennenden Kerzen |
 | 6 | 70 | Wusstest du? | Foto-Spalte links | F6 — Fassade Miodowa 21 |
