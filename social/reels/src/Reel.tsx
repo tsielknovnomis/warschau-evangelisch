@@ -67,7 +67,11 @@ export const Reel: React.FC<ReelProps> = (p) => {
       <Sequence durationInFrames={f(p.endAt)}>
         <Hook hook={p.hook} />
         {p.texts && <Texts texts={p.texts} />}
-        {(p.voices ?? []).map((v, i) => (v.words?.length ? <Captions key={`c${i}`} words={v.words} offset={v.at} /> : null))}
+        {(p.voices ?? []).map((v, i) => (v.words?.length ? (
+          <Sequence key={`c${i}`} durationInFrames={v.dur ? f(v.at + v.dur) : undefined}>
+            <Captions words={v.words} offset={v.at} />
+          </Sequence>
+        ) : null))}
         <Captions words={p.words} offset={p.voAt} top={p.rose && t >= p.rose.from && t < p.rose.to ? "76.5%" : undefined} />
       </Sequence>
       <Sequence from={f(p.endAt) - 6} durationInFrames={f(p.endDur) + 6}>

@@ -1,26 +1,116 @@
 {
   "audio": "reel09/vo.wav",
   "voAt": 0.3,
-  "hook": { "line1": [{ "t": "Unser" }, { "t": "Vorstand", "hl": true }], "line2": "Wer hinter der Gemeinde steht", "until": 8.4 },
+  "hook": {
+    "line1": [
+      {
+        "t": "Unser"
+      },
+      {
+        "t": "Vorstand",
+        "hl": true
+      }
+    ],
+    "line2": "Wer hinter der Gemeinde steht",
+    "until": 8.4
+  },
   "clips": [
-    { "src": "reel09/c1625.mp4", "dur": 2.8, "zoom": [1.0, 1.05] },
-    { "src": "reel09/c1626.mp4", "dur": 2.8, "zoom": [1.0, 1.05] },
-    { "src": "reel09/c1630.mp4", "dur": 2.8, "zoom": [1.0, 1.04] },
-    { "src": "reel09/c1632.mp4", "dur": 10.7 },
-    { "src": "reel09/c1629.mp4", "dur": 11.7 },
-    { "src": "reel09/c1628.mp4", "dur": 9.4 }
+    {
+      "src": "reel09/c1625.mp4",
+      "dur": 2.8,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel09/c1626.mp4",
+      "dur": 2.8,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel09/c1630.mp4",
+      "dur": 2.8,
+      "zoom": [
+        1.0,
+        1.04
+      ]
+    },
+    {
+      "src": "reel09/c1632.mp4",
+      "dur": 11.2
+    },
+    {
+      "src": "reel09/c1629.mp4",
+      "dur": 13.0
+    },
+    {
+      "src": "reel09/c1628.mp4",
+      "dur": 12.4
+    }
   ],
   "voices": [
-    { "audio": "reel09/s1632.wav", "at": 8.4, "dur": 10.7, "wordsFile": "reel09/w1632.json" },
-    { "audio": "reel09/s1629.wav", "at": 19.1, "dur": 11.7, "wordsFile": "reel09/w1629.json" },
-    { "audio": "reel09/s1628.wav", "at": 30.8, "dur": 9.4, "wordsFile": "reel09/w1628.json" }
+    {
+      "audio": "reel09/s1632.wav",
+      "at": 8.4,
+      "dur": 11.2,
+      "wordsFile": "reel09/w1632.json"
+    },
+    {
+      "audio": "reel09/s1629.wav",
+      "at": 19.6,
+      "dur": 13.0,
+      "wordsFile": "reel09/w1629.json"
+    },
+    {
+      "audio": "reel09/s1628.wav",
+      "at": 32.6,
+      "dur": 12.4,
+      "wordsFile": "reel09/w1628.json"
+    }
   ],
   "texts": [
-    { "t": "Jürgen · Vorstand", "from": 8.6, "to": 11.6, "kind": "tag" },
-    { "t": "Jens · Vorstand", "from": 19.3, "to": 22.3, "kind": "tag" },
-    { "t": "Simon · Vorstand", "from": 31.0, "to": 34.0, "kind": "tag" }
+    {
+      "t": "Warum bist du im Vorstand?",
+      "from": 8.5,
+      "to": 19.5,
+      "kind": "question"
+    },
+    {
+      "t": "Jürgen · Vorstand",
+      "from": 8.6,
+      "to": 11.6,
+      "kind": "tag"
+    },
+    {
+      "t": "Warum bist du im Vorstand?",
+      "from": 19.7,
+      "to": 32.5,
+      "kind": "question"
+    },
+    {
+      "t": "Jens · Vorstand",
+      "from": 19.8,
+      "to": 22.8,
+      "kind": "tag"
+    },
+    {
+      "t": "Warum bist du im Vorstand?",
+      "from": 32.7,
+      "to": 44.9,
+      "kind": "question"
+    },
+    {
+      "t": "Simon · Vorstand",
+      "from": 32.8,
+      "to": 35.8,
+      "kind": "tag"
+    }
   ],
-  "endAt": 40.2,
+  "endAt": 45.0,
   "endDur": 3.6,
   "endBg": "brand/endbg.jpg"
 }
