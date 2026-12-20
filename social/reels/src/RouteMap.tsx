@@ -38,10 +38,10 @@ export const RouteMap: React.FC<RouteMapProps> = ({ from, to, mode = "full", key
       ? mode === "pip" ? 1 : 0
       : interpolate(t, [shrinkAt, shrinkAt + 1], [0, 1], ease) - (growAt === undefined ? 0 : interpolate(t, [growAt, growAt + 1], [0, 1], ease));
   const mix = (full: number, small: number) => full + (small - full) * m;
-  const s = mix(13.2, 10.6); // pixels per metre
-  const box = { w: mix(1080, 740), h: mix(1920, 690), x: mix(0, 170), y: mix(0, 140) };
+  const s = mix(13.2, 7.6); // pixels per metre
+  const box = { w: mix(1080, 530), h: mix(1920, 500), x: mix(0, 56), y: mix(0, 150) };
   const mid: Pt = [mix(-10, -9), mix(-14, -13)];
-  const origin: Pt = [box.w / 2 - mid[0] * s, mix(830, 345) - mid[1] * s];
+  const origin: Pt = [box.w / 2 - mid[0] * s, mix(830, 250) - mid[1] * s];
   const dot = along(p);
   const end = route[route.length - 1];
   const arrived = interpolate(p, [0.9, 1], [0, 1], clamp);
@@ -53,7 +53,7 @@ export const RouteMap: React.FC<RouteMapProps> = ({ from, to, mode = "full", key
   );
   return (
     <AbsoluteFill style={{ opacity: o }}>
-      <div style={{ position: "absolute", left: box.x, top: box.y, width: box.w, height: box.h, overflow: "hidden", background: INK.ground, borderRadius: mix(0, 44), boxShadow: `0 14px 40px rgba(0,0,0,${0.45 * m})`, border: `${mix(0, 5)}px solid #fffaf3`, boxSizing: "border-box" }}>
+      <div style={{ position: "absolute", left: box.x, top: box.y, width: box.w, height: box.h, overflow: "hidden", background: INK.ground, borderRadius: mix(0, 36), boxShadow: `0 14px 40px rgba(0,0,0,${0.45 * m})`, border: `${mix(0, 5)}px solid #fffaf3`, boxSizing: "border-box" }}>
         <svg width={box.w} height={box.h} style={{ position: "absolute", left: 0, top: 0 }}>
           <g transform={`translate(${origin[0]} ${origin[1]}) scale(${s})`}>
             {map.roads.map((r, i) => (
@@ -65,22 +65,22 @@ export const RouteMap: React.FC<RouteMapProps> = ({ from, to, mode = "full", key
             {map.buildings.filter((b) => b.k).map((b, i) => (
               <path key={`c${i}`} d={d(b.p as Pt[], true)} fill={b.k === "main" ? INK.cream : INK.sand} stroke={INK.cream} strokeWidth={px(2)} strokeLinejoin="round" />
             ))}
-            {label(-30, 13.4, "ul. Miodowa", mix(34, 28), INK.dim)}
-            {label(13.9, -33, "ul. Leona Schillera", mix(34, 28), INK.dim, -90)}
-            {label(-21, -17.3, "Lutherisches Zentrum", mix(30, 25), "#480048", 0, 800)}
-            {label(-21, -13.2, "Miodowa 21", mix(27, 22), "#7a4a7f")}
+            {label(-30, 13.4, "ul. Miodowa", mix(34, 21), INK.dim)}
+            {label(13.9, -33, "ul. Leona Schillera", mix(34, 21), INK.dim, -90)}
+            {label(-21, -17.3, "Lutherisches Zentrum", mix(30, 18), "#480048", 0, 800)}
+            {label(-21, -13.2, "Miodowa 21", mix(27, 16), "#7a4a7f")}
             <path d={d(route)} fill="none" stroke={INK.gold} strokeOpacity={0.28} strokeWidth={px(mix(14, 10))} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={`${px(2)} ${px(mix(26, 20))}`} />
             <path d={d(route)} fill="none" stroke={INK.gold} strokeWidth={px(mix(14, 10))} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={`${total} ${total}`} strokeDashoffset={total * (1 - p)} />
             <circle cx={route[0][0]} cy={route[0][1]} r={px(mix(15, 11))} fill={INK.ground} stroke={INK.gold} strokeWidth={px(mix(7, 5))} />
             <g opacity={arrived} transform={`translate(${end[0]} ${end[1]})`}>
               <circle r={px((mix(30, 22)) + 26 * (1 - arrived))} fill="none" stroke={INK.gold} strokeWidth={px(4)} opacity={0.6} />
               <rect x={px(mix(-104, -74))} y={px(mix(-116, -84))} width={px(mix(208, 148))} height={px(mix(60, 44))} rx={px(mix(30, 22))} fill={INK.gold} />
-              {label(0, px(mix(-86, -62)), "Eingang", mix(36, 30), "#36013a", 0, 800)}
+              {label(0, px(mix(-86, -62)), "Eingang", mix(36, 23), "#36013a", 0, 800)}
             </g>
-            <circle cx={dot[0]} cy={dot[1]} r={px(mix(18, 14))} fill="#fff" stroke={INK.gold} strokeWidth={px(mix(8, 6))} />
+            <circle cx={dot[0]} cy={dot[1]} r={px(mix(18, 11))} fill="#fff" stroke={INK.gold} strokeWidth={px(mix(8, 6))} />
           </g>
         </svg>
-        <div style={{ position: "absolute", right: mix(28, 16), bottom: mix(24, 10), fontFamily: inter, fontWeight: 700, fontSize: mix(18, 14), color: INK.dim, opacity: 0.8 }}>Karte: © OpenStreetMap</div>
+        <div style={{ position: "absolute", right: mix(28, 16), bottom: mix(24, 10), fontFamily: inter, fontWeight: 700, fontSize: mix(18, 11), color: INK.dim, opacity: 0.8 }}>Karte: © OpenStreetMap</div>
       </div>
     </AbsoluteFill>
   );
