@@ -3,6 +3,7 @@ import { Captions } from "./Captions";
 import { EndCard } from "./EndCard";
 import { Hook } from "./Hook";
 import { LutherRose } from "./LutherRose";
+import { RouteMap } from "./RouteMap";
 import { Texts } from "./Texts";
 import type { Clip, ReelProps } from "./types";
 
@@ -46,6 +47,11 @@ export const Reel: React.FC<ReelProps> = (p) => {
       {p.rose && (
         <Sequence from={f(p.rose.from)} durationInFrames={f(p.rose.to - p.rose.from)}>
           <LutherRose {...p.rose} />
+        </Sequence>
+      )}
+      {p.map && (
+        <Sequence from={f(p.map.from)} durationInFrames={f(p.map.to - p.map.from)}>
+          <RouteMap {...p.map} />
         </Sequence>
       )}
       {p.audio && (
