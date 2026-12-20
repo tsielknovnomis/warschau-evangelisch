@@ -31,7 +31,8 @@ export const Captions: React.FC<{ words: Word[]; offset: number; top?: string }>
   const t = useCurrentFrame() / fps - offset;
   const groups = groupWords(words);
   const gi = groups.findIndex((g, i) => {
-    const end = i + 1 < groups.length ? groups[i + 1][0].s : g[g.length - 1].e + 0.5;
+    // a caption leaves 0.6 s after its last word, so it never sits under the next sound
+    const end = Math.min(i + 1 < groups.length ? groups[i + 1][0].s : Infinity, g[g.length - 1].e + 0.6);
     return t >= g[0].s - 0.05 && t < end;
   });
   if (gi < 0) return null;
