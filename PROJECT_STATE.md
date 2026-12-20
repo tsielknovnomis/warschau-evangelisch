@@ -34,6 +34,7 @@
 - **Anfang Juli** Admin-Dashboard mit Tabs + Suche + Monatsgruppen (skaliert für viele Einträge); SSR-sichtbare Reveals (Progressive Enhancement) nach Bug-Report des Vorstands; SEO-Paket (OG-Image, Apple-Icon, Twitter-Cards, Canonicals)
 
 ## Recently Done
+- **20.12.** Reels: 14 Instagram-Reels als Remotion-Projekt in `social/reels/` (eine Vorlage, je Reel eine Datei in `data/`; Rohmaterial, Ton und fertige Videos liegen nur lokal, nicht im Repo). 10 fertig, bei 4, 12, 13, 14 fehlt noch Simons Stimme (Platzhalter). Sprachaufnahmen über Adobe Podcast Enhance, alle Reels auf rund −16,5 LUFS. Die Website ist davon nicht berührt (`social/` ist aus Lint und Typecheck ausgenommen)
 - **14.12.** Simons Feedback (WhatsApp 07.12.): Termine auf /gottesdienste aufklappbar (Beschreibung aus dem Admin, Ort, Anfahrt-Link — die Beschreibung wurde bisher nirgends öffentlich gezeigt); Mt 18,20 bricht nach dem Komma um; neue Beitrittserklärung (Stand 21.11.2026, BNP-Konto statt altem PEKAO-Konto, ohne angehängte Satzung → Link zur Satzung auf /beitritt)
 - **29.09.** „Immer aktuell" live: ISR stündlich + Client-Uhr, Ausfälle, Ablaufdaten, Admin-Warnungen; Fix: „Über uns"-Dropdown verursachte horizontales Scrollen bei ~1024 px
 - Social-Media-Paket in `social/` (302 ausgearbeitete Content-Ideen als Excel, Bios, Profilbilder, Gruppenbeschreibungen)
