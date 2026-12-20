@@ -54,7 +54,7 @@ export const LutherRose: React.FC<{ stages: RoseStage[]; from: number; to: numbe
         <circle r={33} fill={col(2, "petal")} />
         {rays}
         <path d={HEART} fill={col(1, "heart")} stroke="#5d5d5d" strokeWidth={1} />
-        <path d="M -4.5,-22 h 9 v 9 h 9 v 9 h -9 v 22 h -9 v -22 h -9 v -9 h 9 Z" fill={col(0, "cross")} />
+        <path d="M -3.5,-10 h 7 v 7 h 7.5 v 7 h -7.5 v 13 h -7 v -13 h -7.5 v -7 h 7.5 Z" fill={col(0, "cross")} />
       </svg>
     </div>
   );
