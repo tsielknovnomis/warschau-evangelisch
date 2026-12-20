@@ -17,37 +17,50 @@ Jeder Beitrag geht **gleichzeitig auf Instagram und Facebook** (über die Meta B
 1. **Drehtag** — ein Gottesdienst-Sonntag (2. oder 4. Sonntag im Monat). Das Team filmt alles für die Reels 1–13 und macht die 11 Fotos für die Feedposts. Reel 14 (Advent) wird später im Advent gedreht. Dazu beantwortet es den **Fakten-Check** (Teil A im Dreh-Briefing).
 2. **Texte final** — Moritz gibt Claude die Fakten-Antworten; die Voice-Over-Texte werden angepasst (Platzhalter wie `[DAUER]` werden ersetzt). Erst dann bekommt Simon die finalen Texte.
 3. **Voice-Over + Schnitt** — Simon nimmt auf und schickt die Dateien. Claude schneidet: Untertitel im Gemeinde-Look, Endkarte mit dem nächsten Gottesdienst.
-4. **Start = Tag 0** — frühestens **10 Tage nach dem Drehtag**, damit die ersten 4 Reels fertig im Vorrat liegen. **Tag 0 ist ein Montag.**
+4. **Start = Tag 0** — frühestens **10 Tage nach dem Drehtag**, damit die ersten 4 Reels und 6 Feedbilder fertig im Vorrat liegen. **Tag 0 ist ein Montag.**
 
 ## Veröffentlichungsplan (gerechnet ab Tag 0)
 
-Reels **donnerstags 18:00**, Feedposts **montags 18:00**. Tag 0 = Montag → Tag 3 = Donnerstag.
+Das Profil ist am Anfang leer, deshalb startet es dicht (Moritz 20.12.):
+- **Feedbilder:** zwei pro Woche (Montag und Freitag), bis sechs online sind. Danach eins pro Woche, montags.
+- **Reels:** die ersten vier zu zweit pro Woche (Mittwoch und Samstag). Danach eins pro Woche, donnerstags.
+- Uhrzeit jeweils 18:00. Tag 0 ist ein Montag.
 
-| Tag | Wochentag | Was | Inhalt |
-|---|---|---|---|
-| 0 | Mo | Feedpost 1 | Schön, dass du hier bist (Vorstellung) — auf Facebook **anpinnen** |
-| 3 | Do | Reel 1 | Wir sind da |
-| 10 | Do | Reel 2 | Der Weg zu uns |
-| 14 | Mo | Feedpost 2 | Neu in Warschau? Du bist nicht allein. |
-| 17 | Do | Reel 3 | Dein erster Gottesdienst |
-| 24 | Do | Reel 4 | Unser Pfarrer |
-| 28 | Mo | Feedpost 3 | So erfährst du, wann wir uns treffen (WhatsApp-Gruppe) |
-| 31 | Do | Reel 5 | Das Beste kommt danach |
-| 38 | Do | Reel 6 | Was unser Zeichen bedeutet |
-| 42 | Mo | Feedpost 4 | Wir stellen vor: unser Pfarrer |
-| 45 | Do | Reel 7 | Ein Satz aus der Predigt |
-| 52 | Do | Reel 8 | Warum ich herkomme |
-| 56 | Mo | Feedpost 5 | Wort für die Woche (Vers + Altar) |
-| 59 | Do | Reel 9 | Unser Vorstand |
-| 66 | Do | Reel 10 | Muss ich glauben, um zu kommen? |
-| 70 | Mo | Feedpost 6 | Wusstest du? Unsere Geschichte |
-| 73 | Do | Reel 11 | Sonntagmorgen in 20 Sekunden |
-| 80 | Do | Reel 12 | Bevor du kommst |
-| 84 | Mo | Feedpost 7 | Danke für diesen Sonntag (Rückblick-Foto) |
-| 87 | Do | Reel 13 | Ein Wort, das dir in Warschau hilft |
-| 98 | Mo | Feedpost 8 | Zitat Martin Luther |
-| 112 | Mo | Feedpost 9 | Mitten in Warschau (Kirchenbild) |
-| 126 | Mo | Feedpost 10 | Jeden 2. und 4. Sonntag (Gottesdienst-Rhythmus) |
+Die ersten sechs Feedbilder sagen das Wichtigste: wer wir sind, wann, wo der Eingang ist, wie man Termine erfährt, für wen es ist und wie es abläuft. Die Nummer im Dateinamen ist nur der Name der Datei, die Reihenfolge steht hier.
+
+| Tag | Woche | Wochentag | Was | Inhalt |
+|---|---|---|---|---|
+| 0 | 1 | Mo | Feedbild `post-01.png` | Schön, dass du hier bist (auf Facebook **anpinnen**) |
+| 2 | 1 | Mi | Reel 1 | Wir sind da |
+| 4 | 1 | Fr | Feedbild `post-10.png` | Jeden 2. und 4. Sonntag |
+| 5 | 1 | Sa | Reel 2 | Der Weg zu uns |
+| 7 | 2 | Mo | Feedbild `post-18.png` | Der Eingang ist hinten |
+| 9 | 2 | Mi | Reel 3 | Dein erster Gottesdienst |
+| 11 | 2 | Fr | Feedbild `post-03.png` | Wann ist der nächste Gottesdienst? |
+| 12 | 2 | Sa | Reel 4 | Unser Pfarrer |
+| 14 | 3 | Mo | Feedbild `post-02.png` | Neu in Warschau? |
+| 17 | 3 | Do | Reel 5 | Das Beste kommt danach |
+| 18 | 3 | Fr | Feedbild `post-04.png` | Lieder, die du kennst |
+| 21 | 4 | Mo | Feedbild `post-15.png` | Es gibt Kuchen |
+| 24 | 4 | Do | Reel 6 | Was die Lutherrose bedeutet |
+| 28 | 5 | Mo | Feedbild `post-05.png` | Wort für die Woche (Matthäus 18,20) |
+| 31 | 5 | Do | Reel 7 | Ein Satz aus der Predigt |
+| 35 | 6 | Mo | Feedbild `post-11.png` | Die Kerzen brennen schon |
+| 38 | 6 | Do | Reel 8 | Warum ich herkomme |
+| 42 | 7 | Mo | Feedbild `post-06.png` | Wusstest du? |
+| 45 | 7 | Do | Reel 9 | Unser Vorstand |
+| 49 | 8 | Mo | Feedbild `post-13.png` | Wir singen zusammen |
+| 52 | 8 | Do | Reel 10 | Muss ich glauben, um zu kommen? |
+| 56 | 9 | Mo | Feedbild `post-08.png` | Luther-Zitat |
+| 59 | 9 | Do | Reel 11 | Sonntagmorgen in 20 Sekunden |
+| 63 | 10 | Mo | Feedbild `post-16.png` | Hier ist ein Platz für dich frei |
+| 66 | 10 | Do | Reel 12 | Bevor du kommst |
+| 70 | 11 | Mo | Feedbild `post-12.png` | Wir feiern Abendmahl |
+| 73 | 11 | Do | Reel 13 | Ein Wort, das dir in Warschau hilft |
+| 77 | 12 | Mo | Feedbild `post-14.png` | Sonntag in Warschau |
+| 84 | 13 | Mo | Feedbild `post-07.png` | Danke für diesen Sonntag |
+| 91 | 14 | Mo | Feedbild `post-17.png` | Wort für die Woche (Psalm 119,105) |
+| 98 | 15 | Mo | Feedbild `post-09.png` | Mitten in Warschau |
 
 **Reel 14 „Advent bei uns"** ist ein Joker: Er ersetzt im Advent das Reel der jeweiligen Woche.
 

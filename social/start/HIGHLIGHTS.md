@@ -12,7 +12,7 @@ Sieben Highlights im Profil, damit neue Besucher schnell einen Überblick bekomm
 | 6 | Eindrücke | `6-eindruecke.png` | `eindruecke-1` … `-6` | Fotos ohne viel Text, wird laufend ergänzt |
 | 7 | Kontakt | `7-kontakt.png` | `kontakt-1`, `-2` | WhatsApp-Gruppe, Mail, Website |
 
+Einverständnis für alle gezeigten Personen liegt vor (Moritz 20.12.).
+
 Vor dem Posten klären:
-- `wir-2` zeigt den Pfarrer am Lesepult mit dem Namen Adam Bujok. Name und Einverständnis bestätigen lassen.
-- `wir-3` zeigt den Vorstand (Simon, Jens, Jürgen, von links). Einverständnis für das Foto bestätigen lassen.
 - `ablauf-5` sagt „Wir feiern Abendmahl“ (laut Simons Text in Reel 3 jedes Mal, laut altem Plakat „in der Regel“).

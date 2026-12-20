@@ -1,36 +1,31 @@
-# Die 10 Feedposts
+# Die 18 Feedposts
 
-Format 1080 × 1350 (4:5). Ein Feedpost alle 2 Wochen, montags 18:00 (Tag laut `PLAN.md`).
+Format 1080 × 1350 (4:5). Zwei Feedbilder pro Woche (Montag und Freitag, 18:00), bis sechs online sind, danach eins pro Woche montags (Tag laut `PLAN.md`).
 **Jeder Post bekommt ein eigenes, echtes Foto vom Drehtag** — kein Foto wiederholt sich.
 **Captions** (Instagram + Facebook, fertig zum Kopieren): `CAPTIONS.md`.
 
 **Ein Look, wechselnde Layouts** — gleiche Farben, Schriften, Lutherrose und Fußzeile, aber nie zwei gleiche Layouts nacheinander.
 
-| # | Tag | Thema | Layout | Foto (Dreh-Briefing, Teil F) |
-|---|---|---|---|---|
-| 1 | 0 | Schön, dass du hier bist | Vollbild, Text auf dem Foto | F1 — Saal mit Menschen, von hinten |
-| 2 | 14 | Neu in Warschau? | Fotoband oben | F11 — Straßenszene in der Nähe |
-| 3 | 28 | Wann ist der nächste Gottesdienst? | dunkel mit Foto-Fenster + QR | F5 — Gottesdienst, Blick von hinten zum Altar |
-| 4 | 42 | Lieder, die du kennst | Fotoband oben, groß | F29 — aufgeschlagenes Gesangbuch |
-| 5 | 56 | Wort für die Woche | Foto in der Mitte + Bibelvers | F9 — Altar mit brennenden Kerzen |
-| 6 | 70 | Wusstest du? | Foto-Spalte links | F6 — Fassade Miodowa 21 |
-| 7 | 84 | Danke für diesen Sonntag | Bilderrahmen | F2 — Kaffeetisch mit Menschen |
-| 8 | 98 | Luther-Zitat | Foto-Spalte rechts | F7 — offene Bibel |
-| 9 | 112 | Mitten in Warschau | Vollbild, nur Logo | F10 — Dreifaltigkeitskirche *(optional)* |
-| 10 | 126 | Jeden 2. und 4. Sonntag | Foto vollflächig | F13 — Gottesdienst im Saal, von hinten |
-
-### Weitere Feedbilder zur Auswahl (noch ohne festen Tag)
-
-| # | Thema | Layout | Foto |
-|---|---|---|---|
-| 11 | Die Kerzen brennen schon | dunkel mit Foto-Fenster | F30 — Kerze wird angezündet |
-| 12 | Wir feiern Abendmahl | Fotoband oben, groß | F31 — Bibel, Abendmahlsschale, Kerze |
-| 13 | Wir singen zusammen | Bilderrahmen | F32 — Gemeinde steht und singt |
-| 14 | Sonntag in Warschau | Vollbild, Text auf dem Foto | F33 — Gasse in der Altstadt |
-| 15 | Es gibt Kuchen | Fotoband oben, groß | F34 — Kuchen wird angeschnitten |
-| 16 | Hier ist ein Platz für dich frei | Foto-Spalte rechts | F35 — Stuhlreihen im Saal |
-| 17 | Wort für die Woche (Psalm 119,105) | Foto in der Mitte + Bibelvers | F36 — Kreuz, Bibel, Kerze |
-| 18 | Der Eingang ist hinten | Lageplan oben | F37 — Lageplan mit Weg (aus `reels/src/RouteStory.tsx`) |
+| Reihenfolge | Tag | Datei | Thema | Layout | Foto |
+|---|---|---|---|---|---|
+| 1 | 0 | `post-01.png` | Schön, dass du hier bist | Vollbild, Text auf dem Foto | F1 — Saal mit Menschen, von hinten |
+| 2 | 4 | `post-10.png` | Jeden 2. und 4. Sonntag | Vollbild, Text auf dem Foto | F13 — Gottesdienst im Saal, von hinten |
+| 3 | 7 | `post-18.png` | Der Eingang ist hinten | Lageplan oben | F37 — Lageplan mit Weg |
+| 4 | 11 | `post-03.png` | Wann ist der nächste Gottesdienst? | dunkel mit Foto-Fenster + QR | F5 — Gottesdienst, Blick zum Altar |
+| 5 | 14 | `post-02.png` | Neu in Warschau? | Fotoband oben | F11 — Straßenszene in der Nähe |
+| 6 | 18 | `post-04.png` | Lieder, die du kennst | Fotoband oben, groß | F29 — aufgeschlagenes Gesangbuch |
+| 7 | 21 | `post-15.png` | Es gibt Kuchen | Fotoband oben, groß | F34 — Kuchen wird angeschnitten |
+| 8 | 28 | `post-05.png` | Wort für die Woche (Matthäus 18,20) | Foto in der Mitte + Bibelvers | F9 — Altar mit brennenden Kerzen |
+| 9 | 35 | `post-11.png` | Die Kerzen brennen schon | dunkel mit Foto-Fenster | F30 — Kerze wird angezündet |
+| 10 | 42 | `post-06.png` | Wusstest du? | Fotoband oben | F6 — Fassade Miodowa 21 |
+| 11 | 49 | `post-13.png` | Wir singen zusammen | Bilderrahmen | F32 — Gemeinde steht und singt |
+| 12 | 56 | `post-08.png` | Luther-Zitat | Foto-Spalte rechts | F7 — offene Bibel |
+| 13 | 63 | `post-16.png` | Hier ist ein Platz für dich frei | Foto-Spalte rechts | F35 — Stuhlreihen im Saal |
+| 14 | 70 | `post-12.png` | Wir feiern Abendmahl | Fotoband oben, groß | F31 — Bibel, Abendmahlsschale, Kerze |
+| 15 | 77 | `post-14.png` | Sonntag in Warschau | Vollbild, Text auf dem Foto | F33 — Gasse in der Altstadt |
+| 16 | 84 | `post-07.png` | Danke für diesen Sonntag | Bilderrahmen | F2 — Kaffeetisch mit Menschen |
+| 17 | 91 | `post-17.png` | Wort für die Woche (Psalm 119,105) | Foto in der Mitte + Bibelvers | F36 — Kreuz, Bibel, Kerze |
+| 18 | 98 | `post-09.png` | Mitten in Warschau | Vollbild, nur Logo | F10 — Dreifaltigkeitskirche |
 
 **Ersatz, falls ein Foto fehlt:** Post 2 → vorhandenes Warschau-Panorama · Post 5 → vorhandenes Altarfoto · Post 9 → vorhandenes Foto der Dreifaltigkeitskirche.
 

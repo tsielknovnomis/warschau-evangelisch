@@ -78,7 +78,14 @@ const sign = (c) => `<div><div class="wrap"><div class="sign ${c}">
 </div></div><div class="cap">Wegweiser ${c} · A1 hoch, Pfeil nach links</div></div>`;
 if (location.search.includes("bild")) document.getElementById("lab").textContent = "Plakat: fünf Bilder zur Auswahl";
 const BILD = [["F9", "50% 38%", "1 · Altar weit (bisher)"], ["F28", "50% 55%", "2 · Altar nah, Kerzen und Bibel"], ["F7", "45% 42%", "3 · Kruzifix und Bibel"], ["F19", "50% 60%", "4 · Gesangbücher am Fenster"], ["F13", "50% 42%", "5 · Gottesdienst im Saal"]];
-document.getElementById("row").innerHTML = new URLSearchParams(location.search).get("b") === "bild"
+const one = new URLSearchParams(location.search).get("one"); // single design, full size: roll-hell, roll-dunkel, sign-hell, sign-dunkel
+if (one) {
+  const [kind, c] = one.split("-");
+  document.body.style.cssText = "padding:0; width:auto; margin:0; background:none;";
+  document.body.innerHTML = kind === "roll" ? roll(c) : sign(c);
+  document.querySelector(".cap").remove(); document.querySelector(".wrap").style.boxShadow = "none";
+  document.querySelector(".roll, .sign").style.zoom = 1;
+} else document.getElementById("row").innerHTML = new URLSearchParams(location.search).get("b") === "bild"
   ? BILD.map((b) => roll("hell", b, b[2])).join("")
   : roll("hell") + roll("dunkel") + sign("hell") + sign("dunkel");
 </script></body></html>

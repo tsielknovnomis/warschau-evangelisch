@@ -6,7 +6,7 @@ In der Meta Business Suite: **„Für jede Plattform anpassen“** wählen und d
 # Feedposts
 
 ## Post 1: Schön, dass du hier bist
-*Tag 0 · Facebook: oben anpinnen*
+*Tag 0 · 1. Feedbild · Facebook: oben anpinnen*
 
 **Instagram:**
 ```
@@ -34,14 +34,13 @@ Ob du seit Jahren in Warschau lebst oder gerade erst angekommen bist: Du musst n
 
 ---
 
-## Post 2: Neu in Warschau?
-*Tag 14*
+## Post 10: Jeden 2. und 4. Sonntag
+*Tag 4 · 2. Feedbild*
 
 **Instagram:**
 ```
-Neu in Warschau? Du bist nicht allein. 🌍
-Neue Stadt, neue Sprache, alles fremd. Bei uns triffst du Menschen, die das selbst erlebt haben. Wir feiern Gottesdienst auf Deutsch, trinken danach zusammen Kaffee und helfen einander beim Ankommen.
-Komm einfach vorbei. Du musst niemanden kennen, um dazuzugehören.
+Gottesdienst auf Deutsch: jeden 2. und 4. Sonntag um 09:30 Uhr. 🕘
+Im Lutherischen Zentrum, ul. Miodowa 21, 2. Stock. Den Eingang findest du auf der Rückseite, über die ul. Leona Schillera. Danach gibt es Kaffee und Gespräche. Komm einfach vorbei, so wie du bist.
 
 ⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
 💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
@@ -51,9 +50,37 @@ Komm einfach vorbei. Du musst niemanden kennen, um dazuzugehören.
 
 **Facebook:**
 ```
-Neu in Warschau? Du bist nicht allein. 🌍
-Neue Stadt, neue Sprache, alles fremd. Bei uns triffst du Menschen, die das selbst erlebt haben. Wir feiern Gottesdienst auf Deutsch, trinken danach zusammen Kaffee und helfen einander beim Ankommen.
-Komm einfach vorbei. Du musst niemanden kennen, um dazuzugehören.
+Gottesdienst auf Deutsch: jeden 2. und 4. Sonntag um 09:30 Uhr. 🕘
+Im Lutherischen Zentrum, ul. Miodowa 21, 2. Stock. Den Eingang findest du auf der Rückseite, über die ul. Leona Schillera. Danach gibt es Kaffee und Gespräche. Komm einfach vorbei, so wie du bist.
+
+⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
+💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #DeutscheInPolen #evangelisch
+```
+
+---
+
+## Post 18: Der Eingang ist hinten
+*Tag 7 · 3. Feedbild*
+
+**Instagram:**
+```
+Der Eingang ist hinten. 📍
+Von der ul. Miodowa gehst du um das Haus herum in die ul. Leona Schillera. Dort ist die Tür, dann geht es in den 2. Stock.
+Speicher dir den Plan für deinen ersten Besuch.
+
+⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
+💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
+
+#Warschau #Warszawa #DeutscheInPolen #evangelisch #GottesdienstAufDeutsch #NeuInWarschau #Kirche
+```
+
+**Facebook:**
+```
+Der Eingang ist hinten. 📍
+Von der ul. Miodowa gehst du um das Haus herum in die ul. Leona Schillera. Dort ist die Tür, dann geht es in den 2. Stock.
+Speicher dir den Plan für deinen ersten Besuch.
 
 ⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
 💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
@@ -64,7 +91,7 @@ Komm einfach vorbei. Du musst niemanden kennen, um dazuzugehören.
 ---
 
 ## Post 3: WhatsApp-Gruppe
-*Tag 28*
+*Tag 11 · 4. Feedbild*
 
 **Instagram:**
 ```
@@ -90,8 +117,37 @@ In unserer WhatsApp-Gruppe erfährst du es immer zuerst. Dort stehen auch Änder
 
 ---
 
+## Post 2: Neu in Warschau?
+*Tag 14 · 5. Feedbild*
+
+**Instagram:**
+```
+Neu in Warschau? Du bist nicht allein. 🌍
+Neue Stadt, neue Sprache, alles fremd. Bei uns triffst du Menschen, die das selbst erlebt haben. Wir feiern Gottesdienst auf Deutsch, trinken danach zusammen Kaffee und helfen einander beim Ankommen.
+Komm einfach vorbei. Du musst niemanden kennen, um dazuzugehören.
+
+⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
+💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
+
+#Warschau #Warszawa #DeutscheInPolen #evangelisch #GottesdienstAufDeutsch #NeuInWarschau #Kirche
+```
+
+**Facebook:**
+```
+Neu in Warschau? Du bist nicht allein. 🌍
+Neue Stadt, neue Sprache, alles fremd. Bei uns triffst du Menschen, die das selbst erlebt haben. Wir feiern Gottesdienst auf Deutsch, trinken danach zusammen Kaffee und helfen einander beim Ankommen.
+Komm einfach vorbei. Du musst niemanden kennen, um dazuzugehören.
+
+⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
+💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #DeutscheInPolen #evangelisch
+```
+
+---
+
 ## Post 4: Lieder, die du kennst
-*Tag 42*
+*Tag 18 · 6. Feedbild*
 
 **Instagram:**
 ```
@@ -110,278 +166,6 @@ Und wer nicht singen mag, hört einfach zu.
 Lieder, die du kennst. 🎶
 Die Gesangbücher liegen bereit. Du musst nichts mitbringen.
 Und wer nicht singen mag, hört einfach zu.
-
-⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
-💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
-
-#Warschau #DeutscheInPolen #evangelisch
-```
-
----
-
-## Post 5: Wort für die Woche
-*Tag 56*
-
-**Instagram:**
-```
-„Denn wo zwei oder drei versammelt sind in meinem Namen, da bin ich mitten unter ihnen.“ (Matthäus 18,20)
-Darum kommen wir zusammen: zum Singen, Hören und Beten. Danach gibt es Kaffee. Du bist herzlich eingeladen. 🕊️
-
-⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
-💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
-
-#Warschau #Warszawa #DeutscheInPolen #evangelisch #GottesdienstAufDeutsch #NeuInWarschau #Kirche
-```
-
-**Facebook:**
-```
-„Denn wo zwei oder drei versammelt sind in meinem Namen, da bin ich mitten unter ihnen.“ (Matthäus 18,20)
-Darum kommen wir zusammen: zum Singen, Hören und Beten. Danach gibt es Kaffee. Du bist herzlich eingeladen. 🕊️
-
-⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
-💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
-
-#Warschau #DeutscheInPolen #evangelisch
-```
-
----
-
-## Post 6: Wusstest du?
-*Tag 70*
-
-**Instagram:**
-```
-Wusstest du? Deutschsprachige evangelische Gottesdienste gibt es in Warschau schon seit den 1980er Jahren. 📜
-2011 wurde unsere Gemeinde neu gegründet, seit 2015 sind wir ein eingetragener Verein unter dem Dach der Evangelisch-Augsburgischen Kirche in Polen.
-Mehr über unsere Geschichte: warschau-evangelisch.de/geschichte
-
-⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
-💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
-
-#Warschau #Warszawa #DeutscheInPolen #evangelisch #GottesdienstAufDeutsch #NeuInWarschau #Kirche
-```
-
-**Facebook:**
-```
-Wusstest du? Deutschsprachige evangelische Gottesdienste gibt es in Warschau schon seit den 1980er Jahren. 📜
-2011 wurde unsere Gemeinde neu gegründet, seit 2015 sind wir ein eingetragener Verein unter dem Dach der Evangelisch-Augsburgischen Kirche in Polen.
-Mehr über unsere Geschichte: warschau-evangelisch.de/geschichte
-
-⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
-💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
-
-#Warschau #DeutscheInPolen #evangelisch
-```
-
----
-
-## Post 7: Danke für diesen Sonntag
-*Tag 84*
-
-**Instagram:**
-```
-Danke für diesen Sonntag! 🕊️
-Erst Gottesdienst, dann lange beim Kaffee gesessen. Schön, dass ihr da wart! Nächstes Mal bist du vielleicht auch dabei.
-
-⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
-💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
-
-#Warschau #Warszawa #DeutscheInPolen #evangelisch #GottesdienstAufDeutsch #NeuInWarschau #Kirche
-```
-
-**Facebook:**
-```
-Danke für diesen Sonntag! 🕊️
-Erst Gottesdienst, dann lange beim Kaffee gesessen. Schön, dass ihr da wart! Nächstes Mal bist du vielleicht auch dabei.
-
-⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
-💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
-
-#Warschau #DeutscheInPolen #evangelisch
-```
-
----
-
-## Post 8: Luther-Zitat
-*Tag 98*
-
-**Instagram:**
-```
-„Ein Christenmensch ist ein freier Herr über alle Dinge und niemand untertan. Ein Christenmensch ist ein dienstbarer Knecht aller Dinge und jedermann untertan.“ (Martin Luther, 1520)
-Frei und gerade deshalb für andere da. Zwei Sätze, die scheinbar nicht zusammenpassen, und doch das Herz evangelischen Glaubens beschreiben. Was denkst du darüber?
-
-⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
-💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
-
-#Warschau #Warszawa #DeutscheInPolen #evangelisch #GottesdienstAufDeutsch #NeuInWarschau #Kirche
-```
-
-**Facebook:**
-```
-„Ein Christenmensch ist ein freier Herr über alle Dinge und niemand untertan. Ein Christenmensch ist ein dienstbarer Knecht aller Dinge und jedermann untertan.“ (Martin Luther, 1520)
-Frei und gerade deshalb für andere da. Zwei Sätze, die scheinbar nicht zusammenpassen, und doch das Herz evangelischen Glaubens beschreiben. Was denkst du darüber?
-
-⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
-💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
-
-#Warschau #DeutscheInPolen #evangelisch
-```
-
----
-
-## Post 9: Mitten in Warschau
-*Tag 112*
-
-**Instagram:**
-```
-Mitten in Warschau steht die evangelische Dreifaltigkeitskirche (Kościół Świętej Trójcy) am pl. Małachowskiego, eines der Wahrzeichen der Evangelisch-Augsburgischen Kirche in Polen, zu der auch wir gehören. ⛪
-Unsere deutschsprachigen Gottesdienste feiern wir im Lutherischen Zentrum in der ul. Miodowa 21.
-
-⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
-💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
-
-#Warschau #Warszawa #DeutscheInPolen #evangelisch #GottesdienstAufDeutsch #NeuInWarschau #Kirche
-```
-
-**Facebook:**
-```
-Mitten in Warschau steht die evangelische Dreifaltigkeitskirche (Kościół Świętej Trójcy) am pl. Małachowskiego, eines der Wahrzeichen der Evangelisch-Augsburgischen Kirche in Polen, zu der auch wir gehören. ⛪
-Unsere deutschsprachigen Gottesdienste feiern wir im Lutherischen Zentrum in der ul. Miodowa 21.
-
-⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
-💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
-
-#Warschau #DeutscheInPolen #evangelisch
-```
-
----
-
-## Post 10: Jeden 2. und 4. Sonntag
-*Tag 126*
-
-**Instagram:**
-```
-Gottesdienst auf Deutsch: jeden 2. und 4. Sonntag um 09:30 Uhr. 🕘
-Im Lutherischen Zentrum, ul. Miodowa 21, 2. Stock. Den Eingang findest du auf der Rückseite, über die ul. Leona Schillera. Danach gibt es Kaffee und Gespräche. Komm einfach vorbei, so wie du bist.
-
-⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
-💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
-
-#Warschau #Warszawa #DeutscheInPolen #evangelisch #GottesdienstAufDeutsch #NeuInWarschau #Kirche
-```
-
-**Facebook:**
-```
-Gottesdienst auf Deutsch: jeden 2. und 4. Sonntag um 09:30 Uhr. 🕘
-Im Lutherischen Zentrum, ul. Miodowa 21, 2. Stock. Den Eingang findest du auf der Rückseite, über die ul. Leona Schillera. Danach gibt es Kaffee und Gespräche. Komm einfach vorbei, so wie du bist.
-
-⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
-💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
-
-#Warschau #DeutscheInPolen #evangelisch
-```
-
----
-
-## Post 11: Die Kerzen brennen schon
-*zur Auswahl*
-
-**Instagram:**
-```
-Sonntag, kurz vor halb zehn: Die Kerzen brennen schon. 🕯️
-Die Tür ist offen. Komm rein und such dir einen Platz.
-
-⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
-💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
-
-#Warschau #Warszawa #DeutscheInPolen #evangelisch #GottesdienstAufDeutsch #NeuInWarschau #Kirche
-```
-
-**Facebook:**
-```
-Sonntag, kurz vor halb zehn: Die Kerzen brennen schon. 🕯️
-Die Tür ist offen. Komm rein und such dir einen Platz.
-
-⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
-💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
-
-#Warschau #DeutscheInPolen #evangelisch
-```
-
----
-
-## Post 12: Wir feiern Abendmahl
-*zur Auswahl*
-
-**Instagram:**
-```
-Wir feiern Abendmahl.
-Es gehört bei uns in der Regel zu jedem Gottesdienst dazu.
-
-⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
-💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
-
-#Warschau #Warszawa #DeutscheInPolen #evangelisch #GottesdienstAufDeutsch #NeuInWarschau #Kirche
-```
-
-**Facebook:**
-```
-Wir feiern Abendmahl.
-Es gehört bei uns in der Regel zu jedem Gottesdienst dazu.
-
-⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
-💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
-
-#Warschau #DeutscheInPolen #evangelisch
-```
-
----
-
-## Post 13: Wir singen zusammen
-*zur Auswahl*
-
-**Instagram:**
-```
-Wir singen zusammen. 🎶
-Auch wenn nicht jeder Ton sitzt. Die Lieder stehen im Gesangbuch, und das liegt bereit.
-
-⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
-💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
-
-#Warschau #Warszawa #DeutscheInPolen #evangelisch #GottesdienstAufDeutsch #NeuInWarschau #Kirche
-```
-
-**Facebook:**
-```
-Wir singen zusammen. 🎶
-Auch wenn nicht jeder Ton sitzt. Die Lieder stehen im Gesangbuch, und das liegt bereit.
-
-⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
-💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
-
-#Warschau #DeutscheInPolen #evangelisch
-```
-
----
-
-## Post 14: Sonntag in Warschau
-*zur Auswahl*
-
-**Instagram:**
-```
-Sonntag in Warschau. ☀️
-Erst Gottesdienst, dann ein Spaziergang durch die Altstadt. Sie ist nicht weit vom Lutherischen Zentrum.
-
-⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
-💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
-
-#Warschau #Warszawa #DeutscheInPolen #evangelisch #GottesdienstAufDeutsch #NeuInWarschau #Kirche
-```
-
-**Facebook:**
-```
-Sonntag in Warschau. ☀️
-Erst Gottesdienst, dann ein Spaziergang durch die Altstadt. Sie ist nicht weit vom Lutherischen Zentrum.
 
 ⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
 💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
@@ -392,7 +176,7 @@ Erst Gottesdienst, dann ein Spaziergang durch die Altstadt. Sie ist nicht weit v
 ---
 
 ## Post 15: Es gibt Kuchen
-*zur Auswahl*
+*Tag 21 · 7. Feedbild*
 
 **Instagram:**
 ```
@@ -409,6 +193,143 @@ Nach dem Gottesdienst sitzen wir noch zusammen. Bleib gern dabei, auch beim erst
 ```
 Es gibt Kuchen. ☕
 Nach dem Gottesdienst sitzen wir noch zusammen. Bleib gern dabei, auch beim ersten Besuch.
+
+⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
+💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #DeutscheInPolen #evangelisch
+```
+
+---
+
+## Post 5: Wort für die Woche
+*Tag 28 · 8. Feedbild*
+
+**Instagram:**
+```
+„Denn wo zwei oder drei versammelt sind in meinem Namen, da bin ich mitten unter ihnen.“ (Matthäus 18,20)
+Darum kommen wir zusammen: zum Singen, Hören und Beten. Danach gibt es Kaffee. Du bist herzlich eingeladen. 🕊️
+
+⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
+💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
+
+#Warschau #Warszawa #DeutscheInPolen #evangelisch #GottesdienstAufDeutsch #NeuInWarschau #Kirche
+```
+
+**Facebook:**
+```
+„Denn wo zwei oder drei versammelt sind in meinem Namen, da bin ich mitten unter ihnen.“ (Matthäus 18,20)
+Darum kommen wir zusammen: zum Singen, Hören und Beten. Danach gibt es Kaffee. Du bist herzlich eingeladen. 🕊️
+
+⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
+💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #DeutscheInPolen #evangelisch
+```
+
+---
+
+## Post 11: Die Kerzen brennen schon
+*Tag 35 · 9. Feedbild*
+
+**Instagram:**
+```
+Sonntag, kurz vor halb zehn: Die Kerzen brennen schon. 🕯️
+Die Tür ist offen. Komm rein und such dir einen Platz.
+
+⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
+💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
+
+#Warschau #Warszawa #DeutscheInPolen #evangelisch #GottesdienstAufDeutsch #NeuInWarschau #Kirche
+```
+
+**Facebook:**
+```
+Sonntag, kurz vor halb zehn: Die Kerzen brennen schon. 🕯️
+Die Tür ist offen. Komm rein und such dir einen Platz.
+
+⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
+💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #DeutscheInPolen #evangelisch
+```
+
+---
+
+## Post 6: Wusstest du?
+*Tag 42 · 10. Feedbild*
+
+**Instagram:**
+```
+Wusstest du? Deutschsprachige evangelische Gottesdienste gibt es in Warschau schon seit den 1980er Jahren. 📜
+2011 wurde unsere Gemeinde neu gegründet, seit 2015 sind wir ein eingetragener Verein unter dem Dach der Evangelisch-Augsburgischen Kirche in Polen.
+Mehr über unsere Geschichte: warschau-evangelisch.de/geschichte
+
+⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
+💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
+
+#Warschau #Warszawa #DeutscheInPolen #evangelisch #GottesdienstAufDeutsch #NeuInWarschau #Kirche
+```
+
+**Facebook:**
+```
+Wusstest du? Deutschsprachige evangelische Gottesdienste gibt es in Warschau schon seit den 1980er Jahren. 📜
+2011 wurde unsere Gemeinde neu gegründet, seit 2015 sind wir ein eingetragener Verein unter dem Dach der Evangelisch-Augsburgischen Kirche in Polen.
+Mehr über unsere Geschichte: warschau-evangelisch.de/geschichte
+
+⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
+💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #DeutscheInPolen #evangelisch
+```
+
+---
+
+## Post 13: Wir singen zusammen
+*Tag 49 · 11. Feedbild*
+
+**Instagram:**
+```
+Wir singen zusammen. 🎶
+Auch wenn nicht jeder Ton sitzt. Die Lieder stehen im Gesangbuch, und das liegt bereit.
+
+⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
+💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
+
+#Warschau #Warszawa #DeutscheInPolen #evangelisch #GottesdienstAufDeutsch #NeuInWarschau #Kirche
+```
+
+**Facebook:**
+```
+Wir singen zusammen. 🎶
+Auch wenn nicht jeder Ton sitzt. Die Lieder stehen im Gesangbuch, und das liegt bereit.
+
+⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
+💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #DeutscheInPolen #evangelisch
+```
+
+---
+
+## Post 8: Luther-Zitat
+*Tag 56 · 12. Feedbild*
+
+**Instagram:**
+```
+„Ein Christenmensch ist ein freier Herr über alle Dinge und niemand untertan. Ein Christenmensch ist ein dienstbarer Knecht aller Dinge und jedermann untertan.“ (Martin Luther, 1520)
+Frei und gerade deshalb für andere da. Zwei Sätze, die scheinbar nicht zusammenpassen, und doch das Herz evangelischen Glaubens beschreiben. Was denkst du darüber?
+
+⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
+💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
+
+#Warschau #Warszawa #DeutscheInPolen #evangelisch #GottesdienstAufDeutsch #NeuInWarschau #Kirche
+```
+
+**Facebook:**
+```
+„Ein Christenmensch ist ein freier Herr über alle Dinge und niemand untertan. Ein Christenmensch ist ein dienstbarer Knecht aller Dinge und jedermann untertan.“ (Martin Luther, 1520)
+Frei und gerade deshalb für andere da. Zwei Sätze, die scheinbar nicht zusammenpassen, und doch das Herz evangelischen Glaubens beschreiben. Was denkst du darüber?
 
 ⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
 💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
@@ -419,7 +340,7 @@ Nach dem Gottesdienst sitzen wir noch zusammen. Bleib gern dabei, auch beim erst
 ---
 
 ## Post 16: Hier ist ein Platz für dich frei
-*zur Auswahl*
+*Tag 63 · 13. Feedbild*
 
 **Instagram:**
 ```
@@ -436,6 +357,87 @@ Du musst dich nicht anmelden. Komm einfach um 09:30 Uhr vorbei.
 ```
 Hier ist ein Platz für dich frei.
 Du musst dich nicht anmelden. Komm einfach um 09:30 Uhr vorbei.
+
+⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
+💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #DeutscheInPolen #evangelisch
+```
+
+---
+
+## Post 12: Wir feiern Abendmahl
+*Tag 70 · 14. Feedbild*
+
+**Instagram:**
+```
+Wir feiern Abendmahl.
+Es gehört bei uns in der Regel zu jedem Gottesdienst dazu.
+
+⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
+💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
+
+#Warschau #Warszawa #DeutscheInPolen #evangelisch #GottesdienstAufDeutsch #NeuInWarschau #Kirche
+```
+
+**Facebook:**
+```
+Wir feiern Abendmahl.
+Es gehört bei uns in der Regel zu jedem Gottesdienst dazu.
+
+⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
+💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #DeutscheInPolen #evangelisch
+```
+
+---
+
+## Post 14: Sonntag in Warschau
+*Tag 77 · 15. Feedbild*
+
+**Instagram:**
+```
+Sonntag in Warschau. ☀️
+Erst Gottesdienst, dann ein Spaziergang durch die Altstadt. Sie ist nicht weit vom Lutherischen Zentrum.
+
+⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
+💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
+
+#Warschau #Warszawa #DeutscheInPolen #evangelisch #GottesdienstAufDeutsch #NeuInWarschau #Kirche
+```
+
+**Facebook:**
+```
+Sonntag in Warschau. ☀️
+Erst Gottesdienst, dann ein Spaziergang durch die Altstadt. Sie ist nicht weit vom Lutherischen Zentrum.
+
+⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
+💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #DeutscheInPolen #evangelisch
+```
+
+---
+
+## Post 7: Danke für diesen Sonntag
+*Tag 84 · 16. Feedbild*
+
+**Instagram:**
+```
+Danke für diesen Sonntag! 🕊️
+Erst Gottesdienst, dann lange beim Kaffee gesessen. Schön, dass ihr da wart! Nächstes Mal bist du vielleicht auch dabei.
+
+⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
+💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
+
+#Warschau #Warszawa #DeutscheInPolen #evangelisch #GottesdienstAufDeutsch #NeuInWarschau #Kirche
+```
+
+**Facebook:**
+```
+Danke für diesen Sonntag! 🕊️
+Erst Gottesdienst, dann lange beim Kaffee gesessen. Schön, dass ihr da wart! Nächstes Mal bist du vielleicht auch dabei.
 
 ⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
 💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
@@ -446,7 +448,7 @@ Du musst dich nicht anmelden. Komm einfach um 09:30 Uhr vorbei.
 ---
 
 ## Post 17: Wort für die Woche: Psalm 119,105
-*zur Auswahl*
+*Tag 91 · 17. Feedbild*
 
 **Instagram:**
 ```
@@ -472,14 +474,13 @@ Eine gute Woche euch allen.
 
 ---
 
-## Post 18: Der Eingang ist hinten
-*zur Auswahl*
+## Post 9: Mitten in Warschau
+*Tag 98 · 18. Feedbild*
 
 **Instagram:**
 ```
-Der Eingang ist hinten. 📍
-Von der ul. Miodowa gehst du um das Haus herum in die ul. Leona Schillera. Dort ist die Tür, dann geht es in den 2. Stock.
-Speicher dir den Plan für deinen ersten Besuch.
+Mitten in Warschau steht die evangelische Dreifaltigkeitskirche (Kościół Świętej Trójcy) am pl. Małachowskiego, eines der Wahrzeichen der Evangelisch-Augsburgischen Kirche in Polen, zu der auch wir gehören. ⛪
+Unsere deutschsprachigen Gottesdienste feiern wir im Lutherischen Zentrum in der ul. Miodowa 21.
 
 ⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
 💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
@@ -489,9 +490,8 @@ Speicher dir den Plan für deinen ersten Besuch.
 
 **Facebook:**
 ```
-Der Eingang ist hinten. 📍
-Von der ul. Miodowa gehst du um das Haus herum in die ul. Leona Schillera. Dort ist die Tür, dann geht es in den 2. Stock.
-Speicher dir den Plan für deinen ersten Besuch.
+Mitten in Warschau steht die evangelische Dreifaltigkeitskirche (Kościół Świętej Trójcy) am pl. Małachowskiego, eines der Wahrzeichen der Evangelisch-Augsburgischen Kirche in Polen, zu der auch wir gehören. ⛪
+Unsere deutschsprachigen Gottesdienste feiern wir im Lutherischen Zentrum in der ul. Miodowa 21.
 
 ⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
 💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
@@ -504,7 +504,7 @@ Speicher dir den Plan für deinen ersten Besuch.
 # Reels
 
 ## Reel 1: Wir sind da
-*Tag 3*
+*Tag 2*
 
 **Instagram:**
 ```
@@ -531,7 +531,7 @@ Wir sind eine kleine, offene evangelische Gemeinde und freuen uns über jedes ne
 ---
 
 ## Reel 2: Der Weg zu uns
-*Tag 10*
+*Tag 5*
 
 **Instagram:**
 ```
@@ -560,7 +560,7 @@ Speicher dir das Video für deinen ersten Besuch. Karte und Anfahrt: warschau-ev
 ---
 
 ## Reel 3: Dein erster Gottesdienst
-*Tag 17*
+*Tag 9*
 
 **Instagram:**
 ```
@@ -587,7 +587,7 @@ Keine Anmeldung, kein Dresscode, kein Vorwissen nötig. Komm einfach, so wie du 
 ---
 
 ## Reel 4: Unser Pfarrer
-*Tag 24*
+*Tag 12*
 
 **Instagram:**
 ```
@@ -614,7 +614,7 @@ Drei Fragen, drei ehrliche Antworten. Und am Sonntag kannst du ihn persönlich k
 ---
 
 ## Reel 5: Das Beste kommt danach
-*Tag 31*
+*Tag 17*
 
 **Instagram:**
 ```
@@ -641,7 +641,7 @@ Nach jedem Gottesdienst bleiben wir noch bei Kaffee und Gesprächen zusammen. Ge
 ---
 
 ## Reel 6: Was die Lutherrose bedeutet
-*Tag 38*
+*Tag 24*
 
 **Instagram:**
 ```
@@ -668,7 +668,7 @@ Martin Luther hat sein Siegel 1530 selbst erklärt. Bis heute ist es das Zeichen
 ---
 
 ## Reel 7: Ein Satz aus der Predigt
-*Tag 45*
+*Tag 31*
 
 **Instagram:**
 ```
@@ -695,7 +695,7 @@ Wenn du mehr hören willst: Bei uns wird in jedem Gottesdienst auf Deutsch gepre
 ---
 
 ## Reel 8: Warum ich herkomme
-*Tag 52*
+*Tag 38*
 
 **Instagram:**
 ```
@@ -722,7 +722,7 @@ Und was wäre deine? Vielleicht findest du sie am Sonntag.
 ---
 
 ## Reel 9: Unser Vorstand
-*Tag 59*
+*Tag 45*
 
 **Instagram:**
 ```
@@ -749,7 +749,7 @@ Sie kümmern sich darum, dass bei uns Gottesdienst, Gemeinschaft und vieles mehr
 ---
 
 ## Reel 10: Muss ich glauben, um zu kommen?
-*Tag 66*
+*Tag 52*
 
 **Instagram:**
 ```
@@ -776,7 +776,7 @@ Fragen, Zweifel und Neugier sind bei uns willkommen. Du musst niemanden kennen u
 ---
 
 ## Reel 11: Sonntagmorgen in 20 Sekunden
-*Tag 73*
+*Tag 59*
 
 **Instagram:**
 ```
@@ -803,7 +803,7 @@ Kerzen, Lieder, Kaffee und Menschen, die sich freuen, dass du da bist.
 ---
 
 ## Reel 12: Bevor du kommst
-*Tag 80*
+*Tag 66*
 
 **Instagram:**
 ```
@@ -830,7 +830,7 @@ Stühle, Kerzen, Kaffee: An jedem Gottesdienst-Sonntag bereiten Menschen aus uns
 ---
 
 ## Reel 13: Ein Wort, das dir in Warschau hilft
-*Tag 87*
+*Tag 73*
 
 **Instagram:**
 ```
