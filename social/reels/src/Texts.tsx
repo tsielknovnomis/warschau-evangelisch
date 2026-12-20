@@ -44,14 +44,25 @@ export const Texts: React.FC<{ texts: TextCard[] }> = ({ texts }) => {
                 </span>
               </div>
             );
-          if (kind === "info")
+          if (kind === "info") {
+            // words come in one after another, like a spoken line
+            const words = c.t.split(" ");
+            const out = interpolate(t, [c.to - 0.3, c.to], [1, 0], clamp);
             return (
-              <div key={i} style={{ ...base, top: "66%" }}>
-                <span style={{ display: "inline-block", fontWeight: 700, fontSize: 52, letterSpacing: "-0.01em", color: "#fff", background: C.box, padding: "8px 26px 13px", borderRadius: 16 }}>
-                  {c.t}
+              <div key={i} style={{ ...base, top: "66%", opacity: out }}>
+                <span style={{ display: "inline-block", fontWeight: 700, fontSize: 52, letterSpacing: "-0.01em", color: "#fff", background: C.box, padding: "8px 26px 13px", borderRadius: 16, opacity: interpolate(t, [c.from, c.from + 0.3], [0, 1], clamp) }}>
+                  {words.map((w, j) => {
+                    const p = interpolate(t, [c.from + 0.15 + j * 0.24, c.from + 0.45 + j * 0.24], [0, 1], clamp);
+                    return (
+                      <span key={j} style={{ display: "inline-block", marginRight: j < words.length - 1 ? "0.26em" : 0, opacity: p, transform: `translateY(${(1 - p) * 14}px)` }}>
+                        {w}
+                      </span>
+                    );
+                  })}
                 </span>
               </div>
             );
+          }
           if (kind === "question")
             return (
               <div key={i} style={{ ...base, left: 90, right: 90, top: "12.5%", fontWeight: 800, fontSize: 62, lineHeight: 1.15, letterSpacing: "-0.015em", ...outline }}>
