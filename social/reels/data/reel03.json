@@ -1,0 +1,144 @@
+{
+  "audio": "reel03/vo.wav",
+  "voAt": 0.5,
+  "hook": {
+    "line1": [
+      {
+        "t": "Dein erster"
+      },
+      {
+        "t": "Gottesdienst?",
+        "hl": true
+      }
+    ],
+    "line2": "So läuft er bei uns ab.",
+    "until": 4.5
+  },
+  "texts": [
+    {
+      "t": "ca. 1 Stunde",
+      "from": 8.0,
+      "to": 11.0
+    },
+    {
+      "t": "keine Anmeldung",
+      "from": 24.4,
+      "to": 27.4
+    },
+    {
+      "t": "Liederzettel am Eingang",
+      "from": 29.6,
+      "to": 32.0
+    },
+    {
+      "t": "danach: Kaffee",
+      "from": 38.2,
+      "to": 42.4
+    }
+  ],
+  "clips": [
+    {
+      "src": "reel03/c1612.mp4",
+      "dur": 3.4,
+      "zoom": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "src": "reel03/c1499.mp4",
+      "dur": 2.6
+    },
+    {
+      "src": "reel03/c1612b.mp4",
+      "dur": 2.0,
+      "zoom": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "src": "reel03/c1621.mp4",
+      "dur": 3.0,
+      "zoom": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "src": "reel03/c1620.mp4",
+      "dur": 1.6
+    },
+    {
+      "src": "reel03/c1507.mp4",
+      "dur": 1.7,
+      "zoom": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "src": "reel03/c1619.mp4",
+      "dur": 1.7
+    },
+    {
+      "src": "reel03/c1614.mp4",
+      "dur": 1.6
+    },
+    {
+      "src": "reel03/c1506.mp4",
+      "dur": 1.7
+    },
+    {
+      "src": "reel03/c1591.mp4",
+      "dur": 2.1
+    },
+    {
+      "src": "reel03/c1496.mp4",
+      "dur": 3.0,
+      "zoom": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "src": "reel03/c1510.mp4",
+      "dur": 3.0
+    },
+    {
+      "src": "reel03/c1615.mp4",
+      "dur": 2.2
+    },
+    {
+      "src": "reel03/c1612c.mp4",
+      "dur": 2.4
+    },
+    {
+      "src": "reel03/c1502.mp4",
+      "dur": 1.8
+    },
+    {
+      "src": "reel03/c1617.mp4",
+      "dur": 2.6
+    },
+    {
+      "src": "reel03/c1618.mp4",
+      "dur": 1.8
+    },
+    {
+      "src": "reel03/c1625.mp4",
+      "dur": 2.2
+    },
+    {
+      "src": "reel03/c1627.mp4",
+      "dur": 2.0
+    },
+    {
+      "src": "reel03/c1511.mp4",
+      "dur": 1.9
+    }
+  ],
+  "endAt": 44.3,
+  "endDur": 3.6,
+  "endBg": "brand/endbg.jpg"
+}

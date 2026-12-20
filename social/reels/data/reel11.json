@@ -1,0 +1,83 @@
+{
+  "audio": "",
+  "voAt": 0.5,
+  "hook": {
+    "line1": [],
+    "until": 1
+  },
+  "voices": [
+    {
+      "audio": "reel11/gesang.wav",
+      "at": 0
+    }
+  ],
+  "texts": [
+    {
+      "t": "Sonntag, 9:30.",
+      "from": 0.4,
+      "to": 3.8,
+      "kind": "title"
+    },
+    {
+      "t": "ul. Miodowa 21.",
+      "from": 9.2,
+      "to": 12.8,
+      "kind": "title"
+    },
+    {
+      "t": "Komm, wie du bist.",
+      "from": 17.6,
+      "to": 21.6,
+      "kind": "title"
+    }
+  ],
+  "clips": [
+    {
+      "src": "reel11/c1499.mp4",
+      "dur": 2.8,
+      "zoom": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "src": "reel11/c1588.mp4",
+      "dur": 3.6,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel11/c1609.mp4",
+      "dur": 2.6
+    },
+    {
+      "src": "reel11/c1495.mp4",
+      "dur": 2.0
+    },
+    {
+      "src": "reel11/c1510.mp4",
+      "dur": 2.2
+    },
+    {
+      "src": "reel11/c1503.mp4",
+      "dur": 2.2
+    },
+    {
+      "src": "reel11/c1622.mp4",
+      "dur": 3.6,
+      "zoom": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "src": "reel11/c1627.mp4",
+      "dur": 2.8
+    }
+  ],
+  "endAt": 21.8,
+  "endDur": 3.6,
+  "endBg": "brand/endbg.jpg"
+}

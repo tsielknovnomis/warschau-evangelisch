@@ -1,0 +1,79 @@
+{
+  "audio": "reel10/vo.wav",
+  "voAt": 0.5,
+  "hook": {
+    "line1": [
+      {
+        "t": "Muss ich"
+      },
+      {
+        "t": "glauben,",
+        "hl": true
+      }
+    ],
+    "line2": "um zu kommen?",
+    "until": 4.4
+  },
+  "texts": [
+    {
+      "t": "Nein.",
+      "from": 6.75,
+      "to": 8.4,
+      "kind": "big"
+    },
+    {
+      "t": "Du bist eingeladen.",
+      "from": 15.4,
+      "to": 19.3
+    }
+  ],
+  "clips": [
+    {
+      "src": "reel10/c1507.mp4",
+      "dur": 3.4
+    },
+    {
+      "src": "reel10/c1588.mp4",
+      "dur": 3.4,
+      "zoom": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "src": "reel10/c1589.mp4",
+      "dur": 1.6,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel10/c1501.mp4",
+      "dur": 3.8,
+      "zoom": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "src": "reel10/c1612.mp4",
+      "dur": 3.1
+    },
+    {
+      "src": "reel10/c1495.mp4",
+      "dur": 2.0
+    },
+    {
+      "src": "reel10/c1499.mp4",
+      "dur": 2.0,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    }
+  ],
+  "endAt": 19.3,
+  "endDur": 3.6,
+  "endBg": "brand/endbg.jpg"
+}

@@ -1,0 +1,80 @@
+{
+  "audio": "reel12/vo.wav",
+  "voAt": 0.5,
+  "hook": {
+    "line1": [
+      {
+        "t": "Bevor du"
+      },
+      {
+        "t": "kommst",
+        "hl": true
+      }
+    ],
+    "line2": "ist schon einiges passiert.",
+    "until": 4.5
+  },
+  "texts": [
+    {
+      "t": "Sonntag, kurz vor halb zehn",
+      "from": 4.7,
+      "to": 8.0,
+      "kind": "title"
+    },
+    {
+      "t": "Jetzt fehlst nur noch du.",
+      "from": 18.4,
+      "to": 21.6,
+      "kind": "title"
+    }
+  ],
+  "clips": [
+    {
+      "src": "reel12/c1610.mp4",
+      "dur": 5.0
+    },
+    {
+      "src": "reel12/c1486.mp4",
+      "dur": 1.5
+    },
+    {
+      "src": "reel12/c1588.mp4",
+      "dur": 1.7,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel12/c1514.mp4",
+      "dur": 1.8
+    },
+    {
+      "src": "reel12/c1513.mp4",
+      "dur": 2.1
+    },
+    {
+      "src": "reel12/c1608.mp4",
+      "dur": 2.1
+    },
+    {
+      "src": "reel12/c1627.mp4",
+      "dur": 1.9
+    },
+    {
+      "src": "reel12/c1496.mp4",
+      "dur": 2.0,
+      "zoom": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "src": "reel12/c1612.mp4",
+      "dur": 3.7
+    }
+  ],
+  "endAt": 21.8,
+  "endDur": 3.6,
+  "endBg": "brand/endbg.jpg"
+}

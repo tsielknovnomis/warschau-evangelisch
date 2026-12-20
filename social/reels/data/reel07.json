@@ -1,0 +1,73 @@
+{
+  "audio": "reel07/vo.wav",
+  "voAt": 0.5,
+  "hook": {
+    "line1": [
+      {
+        "t": "Aus der"
+      },
+      {
+        "t": "Predigt",
+        "hl": true
+      }
+    ],
+    "line2": "Ein Gedanke für dich",
+    "until": 3.6
+  },
+  "voices": [
+    {
+      "audio": "reel07/predigt.wav",
+      "at": 3.6,
+      "wordsFile": "reel07/wpredigt.json"
+    }
+  ],
+  "clips": [
+    {
+      "src": "reel07/c1501.mp4",
+      "dur": 3.5,
+      "zoom": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "src": "reel07/c1503.mp4",
+      "dur": 3.3
+    },
+    {
+      "src": "reel07/c1507.mp4",
+      "dur": 3.2,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel07/c1502.mp4",
+      "dur": 3.2
+    },
+    {
+      "src": "reel07/c1589.mp4",
+      "dur": 3.4,
+      "zoom": [
+        1.0,
+        1.04
+      ]
+    },
+    {
+      "src": "reel07/c1506.mp4",
+      "dur": 3.4
+    },
+    {
+      "src": "reel07/c1588.mp4",
+      "dur": 5.5,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    }
+  ],
+  "endAt": 25.5,
+  "endDur": 3.6,
+  "endBg": "brand/endbg.jpg"
+}

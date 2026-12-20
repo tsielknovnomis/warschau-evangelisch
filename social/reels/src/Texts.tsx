@@ -19,7 +19,7 @@ export const Texts: React.FC<{ texts: TextCard[] }> = ({ texts }) => {
           if (kind === "tag")
             return (
               <div key={i} style={{ ...base, top: "62%" }}>
-                <span style={{ display: "inline-block", fontWeight: 700, fontSize: 44, color: C.aubergine, background: "#fffaf3", padding: "10px 28px 12px", borderRadius: 40, boxShadow: "0 6px 18px rgba(0,0,0,0.25)" }}>
+                <span style={{ display: "inline-block", fontWeight: 700, fontSize: 54, color: C.aubergine, background: "#fffaf3", padding: "10px 32px 13px", borderRadius: 44, boxShadow: "0 6px 18px rgba(0,0,0,0.25)" }}>
                   {c.t}
                 </span>
               </div>

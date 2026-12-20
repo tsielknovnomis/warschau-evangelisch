@@ -1,0 +1,98 @@
+{
+  "audio": "reel05/vo.wav",
+  "voAt": 0.5,
+  "hook": {
+    "line1": [
+      {
+        "t": "Das Beste kommt"
+      },
+      {
+        "t": "danach.",
+        "hl": true
+      }
+    ],
+    "line2": "Nach dem Gottesdienst.",
+    "until": 4.4
+  },
+  "texts": [
+    {
+      "t": "Kaffee · Kuchen · Gespräche",
+      "from": 4.9,
+      "to": 7.5,
+      "kind": "title"
+    }
+  ],
+  "clips": [
+    {
+      "src": "reel05/c1510.mp4",
+      "dur": 2.6,
+      "zoom": [
+        1.0,
+        1.04
+      ]
+    },
+    {
+      "src": "reel05/c1511.mp4",
+      "dur": 1.6
+    },
+    {
+      "src": "reel05/c1627.mp4",
+      "dur": 1.5
+    },
+    {
+      "src": "reel05/c1514.mp4",
+      "dur": 1.2
+    },
+    {
+      "src": "reel05/c1626b.mp4",
+      "dur": 2.1
+    },
+    {
+      "src": "reel05/c1512.mp4",
+      "dur": 2.2
+    },
+    {
+      "src": "reel05/c1520.mp4",
+      "dur": 1.4
+    },
+    {
+      "src": "reel05/c1625a.mp4",
+      "dur": 1.8
+    },
+    {
+      "src": "reel05/c1626.mp4",
+      "dur": 1.8,
+      "zoom": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "src": "reel05/c1618.mp4",
+      "dur": 2.2,
+      "zoom": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "src": "reel05/c1513.mp4",
+      "dur": 1.6
+    },
+    {
+      "src": "reel05/c1520b.mp4",
+      "dur": 1.8
+    },
+    {
+      "src": "reel05/c1625b.mp4",
+      "dur": 2.9,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    }
+  ],
+  "endAt": 24.7,
+  "endDur": 3.6,
+  "endBg": "brand/endbg.jpg"
+}
