@@ -2,10 +2,12 @@
 // Merges data/<reel>.json with public/<reel>/words.json and renders out/<reel>.mp4.
 import { execFileSync } from "node:child_process";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+// Extra sounds (data.voices) may name a wordsFile in public/ for their captions.
 
 const [reel, flag, sec] = process.argv.slice(2);
 const props = JSON.parse(readFileSync(`data/${reel}.json`, "utf8"));
-props.words = JSON.parse(readFileSync(`public/${reel}/words.json`, "utf8")).words;
+props.words = props.audio ? JSON.parse(readFileSync(`public/${reel}/words.json`, "utf8")).words : [];
+for (const v of props.voices ?? []) if (v.wordsFile) v.words = JSON.parse(readFileSync(`public/${v.wordsFile}`, "utf8")).words;
 mkdirSync("out", { recursive: true });
 writeFileSync(`out/${reel}.props.json`, JSON.stringify(props));
 const common = ["src/index.ts", "Reel", `--props=out/${reel}.props.json`, "--log=error"];

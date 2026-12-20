@@ -1,0 +1,47 @@
+import { interpolate, useCurrentFrame, useVideoConfig } from "remotion";
+import { C, inter, outline } from "./theme";
+import type { TextCard } from "./types";
+
+const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+
+/** Timed text in the picture: titles at the top, name tags, one big word. */
+export const Texts: React.FC<{ texts: TextCard[] }> = ({ texts }) => {
+  const { fps } = useVideoConfig();
+  const t = useCurrentFrame() / fps;
+  return (
+    <>
+      {texts
+        .filter((c) => t >= c.from && t < c.to)
+        .map((c, i) => {
+          const o = interpolate(t, [c.from, c.from + 0.25, c.to - 0.25, c.to], [0, 1, 1, 0], clamp);
+          const kind = c.kind ?? "title";
+          const base: React.CSSProperties = { position: "absolute", left: 60, right: 60, textAlign: "center", fontFamily: inter, opacity: o };
+          if (kind === "tag")
+            return (
+              <div key={i} style={{ ...base, top: "62%" }}>
+                <span style={{ display: "inline-block", fontWeight: 700, fontSize: 44, color: C.aubergine, background: "#fffaf3", padding: "10px 28px 12px", borderRadius: 40, boxShadow: "0 6px 18px rgba(0,0,0,0.25)" }}>
+                  {c.t}
+                </span>
+              </div>
+            );
+          if (kind === "big")
+            return (
+              <div key={i} style={{ ...base, top: "34%", fontWeight: 800, fontSize: 150, letterSpacing: "-0.02em", ...outline, WebkitTextStroke: "14px #3d1445" }}>
+                {c.t}
+              </div>
+            );
+          if (kind === "sub")
+            return (
+              <div key={i} style={{ ...base, top: "45.5%", fontWeight: 700, fontSize: 50, ...outline }}>
+                {c.t}
+              </div>
+            );
+          return (
+            <div key={i} style={{ ...base, top: "15.5%", fontWeight: 800, fontSize: Math.min(72, Math.round(810 / (c.t.length * 0.53))), letterSpacing: "-0.015em", ...outline }}>
+              {c.t}
+            </div>
+          );
+        })}
+    </>
+  );
+};

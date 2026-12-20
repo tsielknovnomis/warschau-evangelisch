@@ -3,6 +3,7 @@ import { Captions } from "./Captions";
 import { EndCard } from "./EndCard";
 import { Hook } from "./Hook";
 import { LutherRose } from "./LutherRose";
+import { Texts } from "./Texts";
 import type { Clip, ReelProps } from "./types";
 
 const Shot: React.FC<{ clip: Clip }> = ({ clip }) => {
@@ -47,11 +48,20 @@ export const Reel: React.FC<ReelProps> = (p) => {
           <LutherRose {...p.rose} />
         </Sequence>
       )}
-      <Sequence from={f(p.voAt)}>
-        <Audio src={staticFile(p.audio)} />
-      </Sequence>
+      {p.audio && (
+        <Sequence from={f(p.voAt)}>
+          <Audio src={staticFile(p.audio)} />
+        </Sequence>
+      )}
+      {(p.voices ?? []).map((v, i) => (
+        <Sequence key={`v${i}`} from={f(v.at)} durationInFrames={v.dur ? f(v.dur) : undefined}>
+          <Audio src={staticFile(v.audio)} startFrom={f(v.from ?? 0)} volume={v.volume ?? 1} />
+        </Sequence>
+      ))}
       <Sequence durationInFrames={f(p.endAt)}>
         <Hook hook={p.hook} />
+        {p.texts && <Texts texts={p.texts} />}
+        {(p.voices ?? []).map((v, i) => (v.words?.length ? <Captions key={`c${i}`} words={v.words} offset={v.at} /> : null))}
         <Captions words={p.words} offset={p.voAt} top={p.rose && t >= p.rose.from && t < p.rose.to ? "76.5%" : undefined} />
       </Sequence>
       <Sequence from={f(p.endAt) - 6} durationInFrames={f(p.endDur) + 6}>

@@ -10,7 +10,7 @@ export const Hook: React.FC<{ hook: ReelProps["hook"] }> = ({ hook }) => {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
-  if (o <= 0) return null;
+  if (o <= 0 || hook.line1.length === 0) return null;
   // the first line always spans about three quarters of the width, as in the reference reels
   const chars = hook.line1.reduce((n, part) => n + part.t.length + 1, -1);
   const size = Math.min(88, Math.round(810 / (chars * 0.53)));

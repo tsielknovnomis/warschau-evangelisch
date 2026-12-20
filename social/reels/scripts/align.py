@@ -6,11 +6,15 @@ the speech-only timeline in proportion to word length, and clause boundaries
 (. , ? ! : ;) are snapped to the nearest pause. Simon announces "Reel X Version Y"
 first: everything before the first pause of >= 0.9 s is cut off.
 
-usage: align.py <voice.wav|m4a> "<spoken text>" <out.json> <out.wav>
+usage: align.py <voice.wav|m4a> "<spoken text>" <out.json> <out.wav> [keep]
+
+"keep" = original sound of a video clip: nothing is cut or trimmed, so the
+timings stay in sync with the picture.
 """
 import json, re, subprocess, sys
 
 src, text, out_json, out_wav = sys.argv[1:5]
+KEEP = len(sys.argv) > 5 and sys.argv[5] == "keep"
 PAD_IN, PAD_OUT = 0.12, 0.35
 
 def run(cmd):
@@ -40,7 +44,7 @@ if dur - t > 0.05:
     speech.append((t, dur))
 
 # drop the spoken announcement: speech before the first long pause in the first 6 s
-for i in range(len(speech) - 1):
+for i in range(0 if KEEP else len(speech) - 1):
     gap = speech[i + 1][0] - speech[i][1]
     if speech[i][1] < 6 and gap >= 0.9:
         speech = speech[i + 1:]
@@ -79,8 +83,8 @@ for i in range(1, len(timed)):
     timed[i]["s"] = max(timed[i]["s"], timed[i - 1]["s"] + 0.04)
     timed[i - 1]["e"] = min(timed[i - 1]["e"], timed[i]["s"]) if timed[i - 1]["e"] > timed[i]["s"] else timed[i - 1]["e"]
 
-t0 = max(0.0, speech[0][0] - PAD_IN)
-t1 = min(dur, speech[-1][1] + PAD_OUT)
+t0 = 0.0 if KEEP else max(0.0, speech[0][0] - PAD_IN)
+t1 = dur if KEEP else min(dur, speech[-1][1] + PAD_OUT)
 for wd in timed:
     wd["s"] = round(wd["s"] - t0, 3)
     wd["e"] = round(max(wd["e"] - t0, wd["s"] + 0.05), 3)
