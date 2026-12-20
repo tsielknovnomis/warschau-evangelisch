@@ -36,6 +36,12 @@ export const Texts: React.FC<{ texts: TextCard[] }> = ({ texts }) => {
                 {c.t}
               </div>
             );
+          if (kind === "question")
+            return (
+              <div key={i} style={{ ...base, left: 90, right: 90, top: "12.5%", fontWeight: 800, fontSize: 62, lineHeight: 1.15, letterSpacing: "-0.015em", ...outline }}>
+                {c.t}
+              </div>
+            );
           return (
             <div key={i} style={{ ...base, top: "15.5%", fontWeight: 800, fontSize: Math.min(72, Math.round(810 / (c.t.length * 0.53))), letterSpacing: "-0.015em", ...outline }}>
               {c.t}

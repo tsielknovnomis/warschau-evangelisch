@@ -1,21 +1,90 @@
 {
   "audio": "reel08/vo.wav",
   "voAt": 0.5,
-  "hook": { "line1": [{ "t": "Warum ich" }, { "t": "herkomme", "hl": true }], "line2": "Drei aus unserer Gemeinde", "until": 4.5 },
+  "hook": {
+    "line1": [
+      {
+        "t": "Warum ich"
+      },
+      {
+        "t": "herkomme",
+        "hl": true
+      }
+    ],
+    "line2": "Drei aus unserer Gemeinde",
+    "until": 4.5
+  },
   "clips": [
-    { "src": "reel08/c1502.mp4", "dur": 2.2, "zoom": [1.0, 1.05] },
-    { "src": "reel08/c1625.mp4", "dur": 2.3, "zoom": [1.0, 1.05] },
-    { "src": "reel08/c1516.mp4", "dur": 12.7 },
-    { "src": "reel08/c1518.mp4", "dur": 10.5 },
-    { "src": "reel08/c1517.mp4", "dur": 9.1667 }
+    {
+      "src": "reel08/c1502.mp4",
+      "dur": 2.2,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel08/c1625.mp4",
+      "dur": 2.3,
+      "zoom": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "src": "reel08/c1516.mp4",
+      "dur": 14.9
+    },
+    {
+      "src": "reel08/c1518.mp4",
+      "dur": 12.1
+    },
+    {
+      "src": "reel08/c1517.mp4",
+      "dur": 9.35
+    }
   ],
   "voices": [
-    { "audio": "reel08/s1516.wav", "at": 4.5, "dur": 12.7, "wordsFile": "reel08/w1516.json" },
-    { "audio": "reel08/s1518.wav", "at": 17.2, "dur": 10.5, "wordsFile": "reel08/w1518.json" },
-    { "audio": "reel08/s1517.wav", "at": 27.7, "dur": 9.1667, "wordsFile": "reel08/w1517.json" }
+    {
+      "audio": "reel08/s1516.wav",
+      "at": 4.5,
+      "dur": 14.9,
+      "wordsFile": "reel08/w1516.json"
+    },
+    {
+      "audio": "reel08/s1518.wav",
+      "at": 19.4,
+      "dur": 12.1,
+      "wordsFile": "reel08/w1518.json"
+    },
+    {
+      "audio": "reel08/s1517.wav",
+      "at": 31.5,
+      "dur": 9.35,
+      "wordsFile": "reel08/w1517.json"
+    }
   ],
-  "texts": [],
-  "endAt": 36.8667,
+  "texts": [
+    {
+      "t": "Was ist dir an dieser Gemeinde wichtig?",
+      "from": 4.6,
+      "to": 19.3,
+      "kind": "question"
+    },
+    {
+      "t": "Wie hast du uns gefunden?",
+      "from": 19.5,
+      "to": 31.4,
+      "kind": "question"
+    },
+    {
+      "t": "Was sagst du jemandem, der neu in Warschau ist?",
+      "from": 31.6,
+      "to": 40.75,
+      "kind": "question"
+    }
+  ],
+  "endAt": 40.85,
   "endDur": 3.6,
   "endBg": "brand/endbg.jpg"
 }
