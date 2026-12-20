@@ -20,6 +20,7 @@ Ersetzt die alte WordPress-Seite. Inhalt & Struktur bleiben im Kern erhalten, Op
 - `pnpm build` — Production-Build
 - `pnpm test` — Vitest
 - `pnpm lint` — ESLint
+- check: `pnpm lint && pnpm test && pnpm build`
 
 ## Wichtige Konventionen
 - **Eine Fakten-Quelle:** `lib/site-config.ts` (Adresse, Bank, Kontakt, Personen, Social). Nichts duplizieren.
