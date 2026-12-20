@@ -16,6 +16,8 @@ const eslintConfig = defineConfig([
     ".netlify/**",
     ".data/**",
     "scripts/**",
+    // Reel build (own package, own dependencies):
+    "social/**",
   ]),
 ]);
 
