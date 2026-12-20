@@ -24,7 +24,7 @@ export type Voice = {
 };
 
 /** Text in the picture. title = top line, tag = name pill, big = one large word, sub = line under it. */
-export type TextCard = { t: string; from: number; to: number; kind?: "title" | "tag" | "big" | "sub" | "question" | "box" };
+export type TextCard = { t: string; from: number; to: number; kind?: "title" | "tag" | "big" | "sub" | "question" | "box" | "info" };
 
 /** Animated site plan; keys are [second, progress 0..1] pairs for the walking dot; shrinkAt = second at which the full map becomes the small card, growAt = second at which it fills the frame again. */
 export type RouteMapProps = { from: number; to: number; mode?: "full" | "pip"; keys?: [number, number][]; shrinkAt?: number; growAt?: number };
@@ -37,6 +37,7 @@ export type ReelProps = {
   voices?: Voice[];
   texts?: TextCard[];
   clips: Clip[]; // played back to back from 0
+  titleCard?: { until: number; lines: string[]; sub?: string }; // opening title with the Luther rose over the first shots
   rose?: { from: number; to: number; stages: RoseStage[] }; // Luther rose explainer block
   outro?: Clip & { at: number }; // optional clip after the rose block
   endAt: number; // second at which the end card starts

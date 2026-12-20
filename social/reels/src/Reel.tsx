@@ -2,6 +2,7 @@ import { AbsoluteFill, Audio, OffthreadVideo, Sequence, interpolate, staticFile,
 import { Captions } from "./Captions";
 import { EndCard } from "./EndCard";
 import { Hook } from "./Hook";
+import { TitleCard } from "./TitleCard";
 import { LutherRose } from "./LutherRose";
 import { RouteMap } from "./RouteMap";
 import { Texts } from "./Texts";
@@ -66,6 +67,7 @@ export const Reel: React.FC<ReelProps> = (p) => {
       ))}
       <Sequence durationInFrames={f(p.endAt)}>
         <Hook hook={p.hook} />
+        {p.titleCard && <TitleCard {...p.titleCard} />}
         {p.texts && <Texts texts={p.texts} />}
         {(p.voices ?? []).map((v, i) => (v.words?.length ? (
           <Sequence key={`c${i}`} durationInFrames={v.dur ? f(v.at + v.dur) : undefined}>

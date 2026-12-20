@@ -13,22 +13,22 @@
   ],
   "texts": [
     {
-      "t": "Sonntag, 9:30.",
-      "from": 0.4,
-      "to": 3.8,
-      "kind": "box"
+      "t": "Jeden 2. & 4. Sonntag · 9:30 Uhr",
+      "from": 3.0,
+      "to": 8.4,
+      "kind": "info"
     },
     {
-      "t": "ul. Miodowa 21.",
-      "from": 9.2,
-      "to": 12.8,
-      "kind": "box"
+      "t": "ul. Miodowa 21 · 2. Stock",
+      "from": 8.8,
+      "to": 14.2,
+      "kind": "info"
     },
     {
-      "t": "Komm, wie du bist.",
-      "from": 17.6,
+      "t": "Auf Deutsch. Komm, wie du bist.",
+      "from": 14.6,
       "to": 21.6,
-      "kind": "box"
+      "kind": "info"
     }
   ],
   "clips": [
@@ -215,5 +215,14 @@
   ],
   "endAt": 21.8,
   "endDur": 3.6,
-  "endBg": "brand/endbg.jpg"
+  "endBg": "brand/endbg.jpg",
+  "titleCard": {
+    "until": 2.6,
+    "lines": [
+      "Deutscher",
+      "Gottesdienst",
+      "in Warschau"
+    ],
+    "sub": "Evangelisch · auf Deutsch"
+  }
 }
