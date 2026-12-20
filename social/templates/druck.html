@@ -23,11 +23,12 @@ body { background:#d9d5cd; padding:40px; width:2300px; font-family:"Spectral",se
 .roll .time { font-family:"Fraunces"; font-size:62px; font-style:italic; }
 .roll .where { font-size:36px; line-height:1.45; margin-top:36px; }
 .roll .extra { font-size:29px; line-height:1.5; margin-top:28px; }
-.roll .bottom { margin-top:auto; padding:0 80px 130px; display:flex; justify-content:space-between; align-items:flex-end; }
-.roll .qr { width:180px; height:180px; background:#fffdf9; padding:14px; }
-.roll .web { font-family:"Fraunces"; font-size:38px; font-weight:500; }
-.roll .qrbox { text-align:center; flex:0 0 auto; } .roll .qrl { white-space:nowrap; } .roll .qrl { font-size:17px; margin-bottom:12px; letter-spacing:.14em; }
-.roll.hell .qrl { color:#8a6d34; } .roll.dunkel .qrl { color:#d9c491; }
+.roll .bottom { margin-top:auto; padding:0 80px 80px; display:flex; justify-content:space-between; align-items:flex-end; }
+.roll .qr { width:180px; height:180px; background:#fffdf9; padding:14px; display:block; box-sizing:content-box; }
+.roll .web { font-family:"Fraunces"; font-size:34px; font-weight:500; line-height:1; margin-bottom:-4px; }
+.roll .qrbox { flex:0 0 auto; display:flex; align-items:stretch; gap:8px; }
+.roll .qrl { width:20px; height:208px; display:block; } .roll .qrl text { font-family:"Spectral",serif; font-size:17px; font-weight:600; }
+.roll.hell .qrl { fill:#8a6d34; } .roll.dunkel .qrl { fill:#d9c491; }
 
 .roll.hell { background:#faf8f3; color:#2c2230; }
 .roll.hell h1 { color:#480048; } .roll.hell h1 i { color:#8a6d34; }
@@ -58,7 +59,7 @@ body { background:#d9d5cd; padding:40px; width:2300px; font-family:"Spectral",se
 <div class="row" id="row"></div>
 <script>
 const rose = "lutherrose.png";
-const roll = (c, img = ["F9", "50% 38%"], cap) => `<div><div class="wrap"><div class="roll ${c}">
+const roll = (c, img = ["F28", "50% 55%"], cap) => `<div><div class="wrap"><div class="roll ${c}">
   <div class="top"><span class="rosebg"><img class="rose" src="${rose}"></span>
     <h1>Evangelischer<br>Gottesdienst<br><i>auf Deutsch</i></h1>
     <div class="who up">Deutschsprachige Evangelische<br>Seelsorge in Warschau</div></div>
@@ -66,7 +67,7 @@ const roll = (c, img = ["F9", "50% 38%"], cap) => `<div><div class="wrap"><div c
   <div class="info"><div class="when">Jeden 2. und 4. Sonntag</div><div class="time">9:30 Uhr</div>
     <div class="where">Lutherisches Zentrum<br>ul. Miodowa 21, 2. Stock</div>
     <div class="extra">In der Regel mit Heiligem Abendmahl.<br>Kindergottesdienst und Kirchenkaffee.</div></div>
-  <div class="bottom"><div class="web">warschau-evangelisch.de</div><div class="qrbox"><div class="qrl up">WhatsApp-Gruppe</div><img class="qr" src="qr-whatsapp-druck.svg"></div></div>
+  <div class="bottom"><div class="web">warschau-evangelisch.de</div><div class="qrbox"><img class="qr" src="qr-whatsapp-druck.svg"><svg class="qrl" viewBox="0 0 20 208"><text transform="rotate(-90)" x="-208" y="15" textLength="208" lengthAdjust="spacing">WHATSAPP-GRUPPE</text></svg></div></div>
 </div></div><div class="cap">${cap || `Plakat ${c} · 85 × 200 cm`}</div></div>`;
 const sign = (c) => `<div><div class="wrap"><div class="sign ${c}">
   <span class="rosebg"><img class="rose" src="${rose}"></span>

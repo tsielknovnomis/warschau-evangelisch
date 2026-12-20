@@ -5,7 +5,7 @@ Sieben Highlights im Profil, damit neue Besucher schnell einen Überblick bekomm
 | # | Highlight (Name im Profil) | Titelbild | Stories | Inhalt |
 |---|---|---|---|---|
 | 1 | Gottesdienst | `1-gottesdienst.png` | `gottesdienst-1` … `-3` | Wann, nächster Termin über WhatsApp, Kaffee danach |
-| 2 | Anfahrt | `2-anfahrt.png` | `anfahrt-1` … `-5` | Vom Haus über den Eingang hinten bis in den 2. Stock |
+| 2 | Anfahrt | `2-anfahrt.png` | `anfahrt-1`, `anfahrt-1b-weg.mp4` (Lageplan, auf dem der Weg eingezeichnet wird; als Standbild `.png`), `anfahrt-2` … `-5` | Vom Haus über den Eingang hinten bis in den 2. Stock |
 | 3 | Ablauf | `3-ablauf.png` | `ablauf-1` … `-6` | So läuft ein Gottesdienst ab |
 | 4 | Wir | `4-wir.png` | `wir-1` … `-4` | Gemeinde, Pfarrer, Vorstand, Geschichte |
 | 5 | Neu hier? | `5-neu-hier.png` | `neu-1` … `-3` | Für alle, die neu in Warschau sind |

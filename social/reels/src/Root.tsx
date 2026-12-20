@@ -1,5 +1,6 @@
 import { Composition } from "remotion";
 import { Reel } from "./Reel";
+import { RouteStory } from "./RouteStory";
 import type { ReelProps } from "./types";
 
 const empty: ReelProps = {
@@ -15,6 +16,8 @@ const empty: ReelProps = {
 
 /** One composition; each reel is a props file in data/ (see scripts/render.mjs). */
 export const Root: React.FC = () => (
+  <>
+  <Composition id="RouteStory" component={RouteStory} width={1080} height={1920} fps={30} durationInFrames={255} defaultProps={{ plain: false }} />
   <Composition
     id="Reel"
     component={Reel}
@@ -25,4 +28,5 @@ export const Root: React.FC = () => (
     defaultProps={empty}
     calculateMetadata={({ props }) => ({ durationInFrames: Math.round((props.endAt + props.endDur) * 30) })}
   />
+  </>
 );

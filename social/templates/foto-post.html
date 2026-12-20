@@ -81,10 +81,10 @@ const POSTS = {
        kicker: "Ankommen",
        h: 'Neu in Warschau?<br><span class="accent">Du bist nicht allein.</span>',
        t: "Bei uns triffst du Menschen, die Deutsch sprechen und selbst einmal neu hier waren." },
-  4: { layout: "split left", foto: "F3", pos: "22% 50%", hint: "F3 — Gesangbuch und Liedblatt auf einem Stuhl",
+  4: { layout: "band", foto: "F29", pos: "50% 50%", phH: 790, hs: 76, ts: 32, hint: "F29 — aufgeschlagenes Gesangbuch auf dem Tisch",
        kicker: "Im Gottesdienst",
        h: 'Lieder, die du <span class="accent">kennst.</span>',
-       t: "Gesangbuch und Liedblatt liegen auf deinem Platz. Du musst nichts mitbringen." },
+       t: "Die Gesangbücher liegen bereit. Du musst nichts mitbringen." },
   5: { layout: "mid", foto: "F9", pos: "50% 45%", hint: "F9 — Altar mit brennenden Kerzen",
        kicker: "Wort für die Woche",
        quote: "„Denn wo zwei oder drei versammelt sind in meinem Namen, da bin ich mitten unter ihnen.“",
@@ -95,6 +95,39 @@ const POSTS = {
        kicker: "Gottesdienst auf Deutsch",
        h: 'Jeden 2. und 4. <span class="accent">Sonntag.</span>',
        facts: ["🕘&ensp;09:30 Uhr", "📍&ensp;ul. Miodowa 21, 2. Stock", "🚪&ensp;Eingang über die ul. Leona Schillera"] },
+  // 11+ : further posts to choose from
+  11: { layout: "dark", foto: "F30", pos: "70% 60%", phH: 690, hs: 76, ts: 32, hint: "F30 — Kerze wird angezündet",
+       kicker: "Sonntag, kurz vor halb zehn",
+       h: 'Die Kerzen <span class="accent">brennen schon.</span>',
+       t: "Die Tür ist offen. Komm rein und such dir einen Platz." },
+  12: { layout: "band", foto: "F31", pos: "50% 82%", phH: 790, hs: 76, ts: 32, hint: "F31 — Altar mit Kerze, Bibel und Abendmahlsschale",
+       kicker: "Im Gottesdienst",
+       h: 'Wir feiern <span class="accent">Abendmahl.</span>',
+       t: "Es gehört bei uns in der Regel zu jedem Gottesdienst dazu." },
+  13: { layout: "frame", foto: "F32", pos: "50% 70%", hs: 72, ts: 32, hint: "F32 — Gemeinde steht und singt",
+       kicker: "Im Gottesdienst",
+       h: 'Wir singen <span class="accent">zusammen.</span>',
+       t: "Auch wenn nicht jeder Ton sitzt." },
+  14: { layout: "full", foto: "F33", pos: "50% 0%", hint: "F33 — Gasse in der Altstadt",
+       kicker: "Nach dem Gottesdienst",
+       h: 'Sonntag in <span class="accent">Warschau.</span>',
+       t: "Erst Gottesdienst, dann ein Spaziergang durch die Altstadt. Sie ist nicht weit." },
+  15: { layout: "band", foto: "F34", pos: "50% 60%", phH: 790, hs: 76, ts: 32, hint: "F34 — Kuchen wird angeschnitten",
+       kicker: "Kirchenkaffee",
+       h: 'Es gibt <span class="accent">Kuchen.</span>',
+       t: "Nach dem Gottesdienst sitzen wir noch zusammen. Bleib gern dabei." },
+  16: { layout: "split right", foto: "F35", pos: "30% 50%", hint: "F35 — Stuhlreihen im Saal",
+       kicker: "Jeden 2. und 4. Sonntag",
+       h: 'Hier ist ein Platz <span class="accent">für dich frei.</span>',
+       t: "Du musst dich nicht anmelden. Komm einfach um 09:30 Uhr vorbei." },
+  17: { layout: "mid", foto: "F36", pos: "50% 52%", phH: 600, hint: "F36 — Kreuz, Bibel und Kerze auf dem Altar",
+       kicker: "Wort für die Woche",
+       quote: "„Dein Wort ist meines Fußes Leuchte und ein Licht auf meinem Wege.“",
+       cite: "Psalm 119,105" },
+  18: { layout: "band", foto: "F37", phH: 760, hs: 72, hint: "F37 — Lageplan mit dem Weg zum Eingang",
+       kicker: "So findest du uns",
+       h: 'Der Eingang ist <span class="accent">hinten.</span>',
+       t: "Von der ul. Miodowa um das Haus herum in die ul. Leona Schillera. Dann in den 2. Stock.<br><span style='font-size:19px; opacity:.7'>Karte: © OpenStreetMap</span>" },
 };
 
 const p = POSTS[new URLSearchParams(location.search).get("post")];
@@ -104,7 +137,7 @@ tile.className = `tile ${p.layout}${p.layout === "dark" ? " dark" : ""}`;
 
 const head = `<div class="head"><img src="lutherrose.png" alt=""><span class="kicker">${p.kicker}</span></div>`;
 const foot = `<div class="foot" style="padding-top:26px;"><span class="site">warschau-evangelisch.de</span><span class="handle">@warschau.evangelisch</span></div>`;
-const hSize = p.layout.startsWith("split") ? 58 : 66;
+const hSize = p.hs || (p.layout.startsWith("split") ? 58 : 66);
 
 function content() {
   if (p.layout === "person") {
@@ -118,7 +151,7 @@ function content() {
       <figcaption style="margin-top:22px; font-size:25px; color:var(--muted);">${p.cite}</figcaption></figure></div>`;
   }
   let html = `<h1 class="display" style="font-size:${hSize}px; margin-top:28px;">${p.h}</h1>`;
-  if (p.t) html += `<p class="lead" style="font-size:29px; margin-top:22px;">${p.t}</p>`;
+  if (p.t) html += `<p class="lead" style="font-size:${p.ts || 29}px; margin-top:22px;">${p.t}</p>`;
   if (p.facts) html += `<div class="facts">${p.facts.map((f) => `<p>${f}</p>`).join("")}</div>`;
   if (p.qr) html += `<div style="margin-top:30px; display:flex; align-items:center; gap:28px;"><img class="qr" src="whatsapp-qr.svg" alt=""><p style="font-size:25px; line-height:1.45; color:rgba(245,238,230,.8); max-width:540px;">Am Rechner? Einfach mit der Handy-Kamera scannen.</p></div>`;
   return html;
@@ -143,6 +176,7 @@ if (p.layout === "fullchip") {
 }
 
 const ph = document.getElementById("ph");
+if (p.phH) ph.style.height = p.phH + "px";
 const img = new Image();
 img.onload = () => { if (p.pos) img.style.objectPosition = p.pos; ph.appendChild(img); };
 img.onerror = () => { ph.innerHTML = `<div class="placeholder"><span class="hint">Foto ${p.hint}</span></div>`; };
