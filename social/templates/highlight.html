@@ -7,7 +7,12 @@
 const icons={
  gottesdienst:'<svg viewBox="0 0 24 24" fill="none" stroke="#d9c491" stroke-width="1.4" stroke-linecap="round"><path d="M12 2v20M6 8h12"/></svg>',
  anfahrt:'<svg viewBox="0 0 24 24" fill="none" stroke="#d9c491" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg>',
- "ueber-uns":'<img src="lutherrose.png" alt="">'};
+ "ueber-uns":'<img src="lutherrose.png" alt="">',
+ ablauf:'<svg viewBox="0 0 24 24" fill="none" stroke="#d9c491" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.500 0 8.500 1.500 2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500v13"/></svg>',
+ wir:'<svg viewBox="0 0 24 24" fill="none" stroke="#d9c491" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.200"/><path d="M2.800 19.500c.600-3.400 3-5.300 6.200-5.300s5.600 1.900 6.200 5.300"/><circle cx="17" cy="9" r="2.500"/><path d="M17 14c2.400.200 3.800 1.700 4.300 4.200"/></svg>',
+ neu:'<svg viewBox="0 0 24 24" fill="none" stroke="#d9c491" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V3.500h12V21M3.500 21h17"/><circle cx="14.800" cy="12.500" r=".7" fill="#d9c491"/></svg>',
+ eindruecke:'<svg viewBox="0 0 24 24" fill="none" stroke="#d9c491" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3.500 8.500h3.200l1.600-2.500h7.400l1.600 2.500h3.200v10.500h-17z"/><circle cx="12" cy="13.300" r="3.400"/></svg>',
+ kontakt:'<svg viewBox="0 0 24 24" fill="none" stroke="#d9c491" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11.500h-9.500L6 20v-3.500H4z"/></svg>'};
 document.getElementById('c').innerHTML=icons[new URLSearchParams(location.search).get('i')]||'';
 </script>
 </body></html>

@@ -4,17 +4,17 @@
 
 **Name überall:** Evangelisch in Warschau
 **Handle (wo frei):** warschau.evangelisch (X und TikTok: `warschau_evangelisch`, falls der Punkt nicht erlaubt ist)
-**Link überall:** https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8 (WhatsApp-Gruppe) — zweiter Link, wo möglich: https://warschau-evangelisch.de
+**Link überall:** https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8 (WhatsApp-Gruppe); zweiter Link, wo möglich: https://warschau-evangelisch.de
 
 ## Dateien
 
 | Plattform | Profilbild | Banner |
 |---|---|---|
-| Instagram | `profilbild.png` (1080×1080) | — (gibt es nicht) |
+| Instagram | `profilbild.png` (1080×1080) | gibt es nicht |
 | Facebook | `profilbild.png` | `facebook-titelbild.png` (1640×624) |
 | YouTube | `profilbild.png` | `youtube-banner.png` (2560×1440, Text in der sicheren Mitte) |
 | X | `profilbild.png` | `x-header.png` (1500×500) |
-| TikTok | `profilbild.png` | — (gibt es nicht) |
+| TikTok | `profilbild.png` | gibt es nicht |
 
 Banner neu erzeugen: in `social/templates/` `python3 -m http.server 8321`, dann `banner.html?p=youtube` (2560×1440) oder `banner.html?p=x` (1500×500) mit Chrome headless als Screenshot.
 
@@ -35,7 +35,7 @@ Evangelische Gemeinde auf Deutsch in Warschau. Gottesdienst jeden 2. und 4. Sonn
 ```
 Info-Text:
 ```
-Wir sind die deutschsprachige evangelisch-lutherische Gemeinde in Warschau — ein offenes Haus für alle, die Gottesdienst auf Deutsch feiern und Gemeinschaft finden möchten.
+Wir sind die deutschsprachige evangelisch-lutherische Gemeinde in Warschau. Bei uns feierst du Gottesdienst auf Deutsch und lernst Leute kennen.
 
 Gottesdienst: jeden 2. und 4. Sonntag, 9:30 Uhr
 Ort: Lutherisches Zentrum, ul. Miodowa 21, 2. Stock (Eingang über die ul. Leona Schillera)
@@ -47,7 +47,7 @@ Mehr: https://warschau-evangelisch.de
 
 ### YouTube (Kanalbeschreibung)
 ```
-Evangelisch in Warschau — die deutschsprachige evangelisch-lutherische Gemeinde in Warschau.
+Evangelisch in Warschau: die deutschsprachige evangelisch-lutherische Gemeinde in Warschau.
 
 Hier findest du Predigten, Einblicke in unsere Gottesdienste und kurze Videos aus dem Gemeindeleben.
 
