@@ -62,6 +62,29 @@ Die ersten sechs Feedbilder sagen das Wichtigste: wer wir sind, wann, wo der Ein
 | 91 | 14 | Mo | Feedbild `post-17.png` | Wort für die Woche (Psalm 119,105) |
 | 98 | 15 | Mo | Feedbild `post-09.png` | Mitten in Warschau |
 
+### Vor Weihnachten 2026 (nur jetzt möglich)
+
+Start am Montag, 21.12. = Tag 0. Der normale Plan läuft, dazu kommen drei Dinge, die nur diese Woche gehen:
+
+| Datum | Was | Datei |
+|---|---|---|
+| Mo 21.12. | Feedbild 1 (Plan) | `feed/post-01.png` |
+| Di 22.12. | Einladung zur Christvesper, als Feedbild und als Story | `feed/weihnachten-christvesper.png`, `stories/weihnachten-1.png` |
+| Mi 23.12. | Reel 14 „Advent bei uns“ statt Reel 1, falls die Stimme bis dahin aufgenommen ist; sonst Reel 1 | Reel 14 |
+| Do 24.12. | morgens die Christvesper-Story noch einmal, abends der Weihnachtsgruß | `stories/weihnachten-1.png`, `feed/weihnachten-gruss.png` |
+| ab Sa 26.12. | Plan weiter (Feedbild „Jeden 2. und 4. Sonntag“ vom 25. auf Montag, 28.12. schieben) | |
+
+Nach dem 24.12. die Christvesper-Einladung archivieren, damit kein alter Termin im Profil steht.
+
+Caption Christvesper:
+> Heiligabend in Warschau: Christvesper auf Deutsch. 🕯️
+> Donnerstag, 24. Dezember, 15:00 Uhr, mit Pfarrer Adam Bujok. Lutherisches Zentrum, ul. Miodowa 21, 2. Stock. Der Eingang ist auf der Rückseite, über die ul. Leona Schillera.
+> Komm dazu und bring gern jemanden mit.
+
+Caption Weihnachtsgruß:
+> „Fürchtet euch nicht!“ (Lukas 2,10)
+> Wir wünschen dir und deinen Liebsten ein gesegnetes und friedliches Weihnachtsfest. 🎄
+
 **Reel 14 „Advent bei uns"** ist ein Joker: Er ersetzt im Advent das Reel der jeweiligen Woche.
 
 Details: `REELS.md` (Szenen, Sprechtexte), `FEEDPOSTS.md` (Fotos, Layouts), `CAPTIONS.md` (alle Captions fertig zum Kopieren).

@@ -128,6 +128,12 @@ const POSTS = {
        kicker: "So findest du uns",
        h: 'Der Eingang ist <span class="accent">hinten.</span>',
        t: "Von der ul. Miodowa um das Haus herum in die ul. Leona Schillera. Dann in den 2. Stock.<br><span style='font-size:19px; opacity:.7'>Karte: © OpenStreetMap</span>" },
+  // one-off: Christmas Eve 2026 (take down after the 24th)
+  xmas: { layout: "dark", foto: "F36", pos: "50% 55%", phH: 560, hs: 80, hint: "F36 — Kreuz, Bibel und Kerze auf dem Altar",
+       kicker: "Heiligabend in Warschau",
+       h: 'Christvesper <span class="accent">auf Deutsch.</span>',
+       t: "Mit Pfarrer Adam Bujok. Komm dazu und bring gern jemanden mit.",
+       facts: ["🕒&ensp;Donnerstag, 24. Dezember, 15:00 Uhr", "📍&ensp;ul. Miodowa 21, 2. Stock", "🚪&ensp;Eingang über die ul. Leona Schillera"] },
 };
 
 const p = POSTS[new URLSearchParams(location.search).get("post")];
