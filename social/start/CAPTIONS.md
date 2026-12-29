@@ -1,6 +1,6 @@
 # Captions, fertig zum Kopieren
 
-Für jeden Post und jedes Reel: eine Fassung für **Instagram** und eine für **Facebook**.
+Für jeden Post und jedes Reel: je eine Fassung für **Instagram** (auch TikTok), **Facebook** (auch YouTube) und **X**.
 In der Meta Business Suite: **„Für jede Plattform anpassen“** wählen und die passende Fassung einfügen.
 
 # Feedposts
@@ -32,6 +32,16 @@ Ob du seit Jahren in Warschau lebst oder gerade erst angekommen bist: Du musst n
 #Warschau #DeutscheInPolen #evangelisch
 ```
 
+**X:**
+```
+Schön, dass du hier bist! 🕊️ Wir sind die deutschsprachige evangelische Gemeinde in Warschau. Du musst niemanden kennen, um dazuzugehören.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
+```
+
 ---
 
 ## Post 10: Jeden 2. und 4. Sonntag
@@ -57,6 +67,16 @@ Im Lutherischen Zentrum, ul. Miodowa 21, 2. Stock. Den Eingang findest du auf de
 💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
 
 #Warschau #DeutscheInPolen #evangelisch
+```
+
+**X:**
+```
+Gottesdienst auf Deutsch in Warschau. 🕘 Der Eingang ist auf der Rückseite, über die ul. Leona Schillera. Danach gibt es Kaffee.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
 ```
 
 ---
@@ -88,6 +108,16 @@ Speicher dir den Plan für deinen ersten Besuch.
 #Warschau #DeutscheInPolen #evangelisch
 ```
 
+**X:**
+```
+Der Eingang ist hinten. 📍 Von der ul. Miodowa um das Haus herum in die ul. Leona Schillera, dann in den 2. Stock.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
+```
+
 ---
 
 ## Post 3: WhatsApp-Gruppe
@@ -113,6 +143,16 @@ In unserer WhatsApp-Gruppe erfährst du es immer zuerst. Dort stehen auch Änder
 👉 Zur WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
 
 #Warschau #DeutscheInPolen #evangelisch
+```
+
+**X:**
+```
+Wann ist der nächste Gottesdienst? 💬 In unserer WhatsApp-Gruppe erfährst du es immer zuerst.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
 ```
 
 ---
@@ -144,6 +184,16 @@ Komm einfach vorbei. Du musst niemanden kennen, um dazuzugehören.
 #Warschau #DeutscheInPolen #evangelisch
 ```
 
+**X:**
+```
+Neu in Warschau? Du bist nicht allein. 🌍 Bei uns triffst du Menschen, die das selbst erlebt haben. Komm einfach vorbei.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
+```
+
 ---
 
 ## Post 4: Lieder, die du kennst
@@ -173,6 +223,16 @@ Und wer nicht singen mag, hört einfach zu.
 #Warschau #DeutscheInPolen #evangelisch
 ```
 
+**X:**
+```
+Lieder, die du kennst. 🎶 Die Gesangbücher liegen bereit. Und wer nicht singen mag, hört einfach zu.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
+```
+
 ---
 
 ## Post 15: Es gibt Kuchen
@@ -198,6 +258,16 @@ Nach dem Gottesdienst sitzen wir noch zusammen. Bleib gern dabei, auch beim erst
 💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
 
 #Warschau #DeutscheInPolen #evangelisch
+```
+
+**X:**
+```
+Es gibt Kuchen. ☕ Nach dem Gottesdienst sitzen wir noch zusammen. Bleib gern dabei, auch beim ersten Besuch.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
 ```
 
 ---
@@ -227,6 +297,16 @@ Darum kommen wir zusammen: zum Singen, Hören und Beten. Danach gibt es Kaffee. 
 #Warschau #DeutscheInPolen #evangelisch
 ```
 
+**X:**
+```
+„Denn wo zwei oder drei versammelt sind in meinem Namen, da bin ich mitten unter ihnen.“ (Matthäus 18,20) Du bist herzlich eingeladen. 🕊️
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
+```
+
 ---
 
 ## Post 11: Die Kerzen brennen schon
@@ -252,6 +332,16 @@ Die Tür ist offen. Komm rein und such dir einen Platz.
 💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
 
 #Warschau #DeutscheInPolen #evangelisch
+```
+
+**X:**
+```
+Sonntag, kurz vor halb zehn: Die Kerzen brennen schon. 🕯️ Die Tür ist offen. Komm rein und such dir einen Platz.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
 ```
 
 ---
@@ -283,6 +373,16 @@ Mehr über unsere Geschichte: warschau-evangelisch.de/geschichte
 #Warschau #DeutscheInPolen #evangelisch
 ```
 
+**X:**
+```
+Wusstest du? Gottesdienste auf Deutsch gibt es in Warschau schon seit den 1980er Jahren. 📜 Mehr: warschau-evangelisch.de/geschichte
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
+```
+
 ---
 
 ## Post 13: Wir singen zusammen
@@ -308,6 +408,16 @@ Auch wenn nicht jeder Ton sitzt. Die Lieder stehen im Gesangbuch, und das liegt 
 💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
 
 #Warschau #DeutscheInPolen #evangelisch
+```
+
+**X:**
+```
+Wir singen zusammen. 🎶 Auch wenn nicht jeder Ton sitzt. Das Gesangbuch liegt bereit.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
 ```
 
 ---
@@ -337,6 +447,15 @@ Frei und gerade deshalb für andere da. Zwei Sätze, die scheinbar nicht zusamme
 #Warschau #DeutscheInPolen #evangelisch
 ```
 
+**X:**
+```
+„Ein Christenmensch ist ein freier Herr über alle Dinge und niemand untertan. Ein Christenmensch ist ein dienstbarer Knecht aller Dinge und jedermann untertan.“ (Martin Luther, 1520)
+
+Was denkst du darüber?
+
+#Luther #evangelisch #Warschau
+```
+
 ---
 
 ## Post 16: Hier ist ein Platz für dich frei
@@ -362,6 +481,16 @@ Du musst dich nicht anmelden. Komm einfach um 09:30 Uhr vorbei.
 💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
 
 #Warschau #DeutscheInPolen #evangelisch
+```
+
+**X:**
+```
+Hier ist ein Platz für dich frei. Du musst dich nicht anmelden. Komm einfach vorbei.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
 ```
 
 ---
@@ -391,6 +520,16 @@ Es gehört bei uns in der Regel zu jedem Gottesdienst dazu.
 #Warschau #DeutscheInPolen #evangelisch
 ```
 
+**X:**
+```
+Wir feiern Abendmahl. Es gehört bei uns in der Regel zu jedem Gottesdienst dazu.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
+```
+
 ---
 
 ## Post 14: Sonntag in Warschau
@@ -416,6 +555,16 @@ Erst Gottesdienst, dann ein Spaziergang durch die Altstadt. Sie ist nicht weit v
 💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
 
 #Warschau #DeutscheInPolen #evangelisch
+```
+
+**X:**
+```
+Sonntag in Warschau. ☀️ Erst Gottesdienst, dann ein Spaziergang durch die Altstadt.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
 ```
 
 ---
@@ -445,6 +594,16 @@ Erst Gottesdienst, dann lange beim Kaffee gesessen. Schön, dass ihr da wart! N�
 #Warschau #DeutscheInPolen #evangelisch
 ```
 
+**X:**
+```
+Danke für diesen Sonntag! 🕊️ Erst Gottesdienst, dann lange beim Kaffee gesessen. Nächstes Mal bist du vielleicht auch dabei.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
+```
+
 ---
 
 ## Post 17: Wort für die Woche: Psalm 119,105
@@ -472,6 +631,16 @@ Eine gute Woche euch allen.
 #Warschau #DeutscheInPolen #evangelisch
 ```
 
+**X:**
+```
+„Dein Wort ist meines Fußes Leuchte und ein Licht auf meinem Wege.“ (Psalm 119,105) 🕯️ Eine gute Woche euch allen.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
+```
+
 ---
 
 ## Post 9: Mitten in Warschau
@@ -497,6 +666,16 @@ Unsere deutschsprachigen Gottesdienste feiern wir im Lutherischen Zentrum in der
 💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
 
 #Warschau #DeutscheInPolen #evangelisch
+```
+
+**X:**
+```
+Mitten in Warschau steht die evangelische Dreifaltigkeitskirche. ⛪ Unsere Gottesdienste auf Deutsch feiern wir im Lutherischen Zentrum.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
 ```
 
 ---
@@ -528,6 +707,18 @@ Wir sind eine kleine, offene evangelische Gemeinde und freuen uns über jedes ne
 #Warschau #DeutscheInPolen #evangelisch
 ```
 
+**YouTube:** Titel `Gottesdienst auf Deutsch in Warschau`, Beschreibung wie Facebook.
+
+**X:**
+```
+Wusstest du, dass es mitten in Warschau Gottesdienst auf Deutsch gibt? 🕊️ Wir freuen uns über jedes neue Gesicht.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
+```
+
 ---
 
 ## Reel 2: Der Weg zu uns
@@ -557,6 +748,18 @@ Speicher dir das Video für deinen ersten Besuch. Karte und Anfahrt: warschau-ev
 #Warschau #DeutscheInPolen #evangelisch
 ```
 
+**YouTube:** Titel `So findest du zu uns: der Weg zum Eingang`, Beschreibung wie Facebook.
+
+**X:**
+```
+So findest du zu uns. 📍 Der Eingang liegt auf der Rückseite, über die ul. Leona Schillera. Dann in den 2. Stock.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
+```
+
 ---
 
 ## Reel 3: Dein erster Gottesdienst
@@ -584,6 +787,18 @@ Keine Anmeldung, kein Dresscode, kein Vorwissen nötig. Komm einfach, so wie du 
 #Warschau #DeutscheInPolen #evangelisch
 ```
 
+**YouTube:** Titel `Dein erster Gottesdienst bei uns`, Beschreibung wie Facebook.
+
+**X:**
+```
+So läuft dein erster Gottesdienst bei uns ab. 🕊️ Du musst dich nicht anmelden. Komm einfach, so wie du bist.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
+```
+
 ---
 
 ## Reel 4: Unser Pfarrer
@@ -592,7 +807,7 @@ Keine Anmeldung, kein Dresscode, kein Vorwissen nötig. Komm einfach, so wie du 
 **Instagram:**
 ```
 Darf ich vorstellen: Adam Bujok, unser Pfarrer. 🙌
-Drei Fragen, drei ehrliche Antworten. Und am Sonntag kannst du ihn persönlich kennenlernen.
+Er feiert mit uns die Gottesdienste und ist für dich da. Am Sonntag kannst du ihn persönlich kennenlernen.
 
 ⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
 💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → Link im Profil
@@ -603,12 +818,24 @@ Drei Fragen, drei ehrliche Antworten. Und am Sonntag kannst du ihn persönlich k
 **Facebook:**
 ```
 Darf ich vorstellen: Adam Bujok, unser Pfarrer. 🙌
-Drei Fragen, drei ehrliche Antworten. Und am Sonntag kannst du ihn persönlich kennenlernen.
+Er feiert mit uns die Gottesdienste und ist für dich da. Am Sonntag kannst du ihn persönlich kennenlernen.
 
 ⛪ Gottesdienst jeden 2. und 4. Sonntag, 09:30 Uhr · ul. Miodowa 21 (2. Stock, Eingang über ul. Leona Schillera)
 💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
 
 #Warschau #DeutscheInPolen #evangelisch
+```
+
+**YouTube:** Titel `Unser Pfarrer Adam Bujok`, Beschreibung wie Facebook.
+
+**X:**
+```
+Darf ich vorstellen: Adam Bujok, unser Pfarrer. 🙌 Am Sonntag kannst du ihn persönlich kennenlernen.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
 ```
 
 ---
@@ -638,6 +865,18 @@ Nach jedem Gottesdienst bleiben wir noch bei Kaffee und Gesprächen zusammen. Ge
 #Warschau #DeutscheInPolen #evangelisch
 ```
 
+**YouTube:** Titel `Nach dem Gottesdienst: Kaffee und Gespräche`, Beschreibung wie Facebook.
+
+**X:**
+```
+Das Beste kommt danach. ☕ Nach jedem Gottesdienst bleiben wir bei Kaffee und Gesprächen zusammen.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
+```
+
 ---
 
 ## Reel 6: Was die Lutherrose bedeutet
@@ -663,6 +902,18 @@ Martin Luther hat sein Siegel 1530 selbst erklärt. Bis heute ist es das Zeichen
 💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
 
 #Warschau #DeutscheInPolen #evangelisch
+```
+
+**YouTube:** Titel `Was die Lutherrose bedeutet`, Beschreibung wie Facebook.
+
+**X:**
+```
+Kreuz, Herz, Rose, Himmel, Ring: was die Lutherrose bedeutet. 🌹 Martin Luther hat sein Siegel 1530 selbst erklärt.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
 ```
 
 ---
@@ -692,6 +943,18 @@ Wenn du mehr hören willst: Bei uns wird in jedem Gottesdienst auf Deutsch gepre
 #Warschau #DeutscheInPolen #evangelisch
 ```
 
+**YouTube:** Titel `Ein Satz aus der Predigt`, Beschreibung wie Facebook.
+
+**X:**
+```
+Ein Gedanke aus unserer Predigt zum Mitnehmen. 🕊️
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
+```
+
 ---
 
 ## Reel 8: Warum ich herkomme
@@ -717,6 +980,18 @@ Und was wäre deine? Vielleicht findest du sie am Sonntag.
 💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
 
 #Warschau #DeutscheInPolen #evangelisch
+```
+
+**YouTube:** Titel `Warum ich herkomme`, Beschreibung wie Facebook.
+
+**X:**
+```
+Warum kommst du hierher? Drei Antworten aus unserer Gemeinde. 💛 Und was wäre deine?
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
 ```
 
 ---
@@ -746,6 +1021,18 @@ Sie kümmern sich darum, dass bei uns Gottesdienst, Gemeinschaft und vieles mehr
 #Warschau #DeutscheInPolen #evangelisch
 ```
 
+**YouTube:** Titel `Unser Vorstand stellt sich vor`, Beschreibung wie Facebook.
+
+**X:**
+```
+Das ist unser Vorstand: Jürgen, Jens und Simon. 👋 Sprich sie am Sonntag gern an.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
+```
+
 ---
 
 ## Reel 10: Muss ich glauben, um zu kommen?
@@ -771,6 +1058,18 @@ Fragen, Zweifel und Neugier sind bei uns willkommen. Du musst niemanden kennen u
 💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
 
 #Warschau #DeutscheInPolen #evangelisch
+```
+
+**YouTube:** Titel `Muss ich glauben, um zu kommen?`, Beschreibung wie Facebook.
+
+**X:**
+```
+Muss ich glauben, um zu kommen? Nein. 🕊️ Fragen, Zweifel und Neugier sind bei uns willkommen.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
 ```
 
 ---
@@ -800,6 +1099,18 @@ Kerzen, Lieder, Kaffee und Menschen, die sich freuen, dass du da bist.
 #Warschau #DeutscheInPolen #evangelisch
 ```
 
+**YouTube:** Titel `Sonntagmorgen in 20 Sekunden`, Beschreibung wie Facebook.
+
+**X:**
+```
+Ein Sonntagmorgen bei uns in 20 Sekunden. 🕊️ Kerzen, Lieder, Kaffee und Menschen, die sich freuen, dass du da bist.
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
+```
+
 ---
 
 ## Reel 12: Bevor du kommst
@@ -825,6 +1136,18 @@ Stühle, Kerzen, Kaffee: An jedem Gottesdienst-Sonntag bereiten Menschen aus uns
 💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
 
 #Warschau #DeutscheInPolen #evangelisch
+```
+
+**YouTube:** Titel `Bevor du kommst`, Beschreibung wie Facebook.
+
+**X:**
+```
+Bevor du kommst, ist schon einiges passiert. ☕ Danke an alle, die an jedem Gottesdienst-Sonntag mit anpacken! 💛
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
 ```
 
 ---
@@ -856,6 +1179,18 @@ Welches polnische Wort hat dir am Anfang am meisten geholfen?
 #Warschau #DeutscheInPolen #evangelisch
 ```
 
+**YouTube:** Titel `Dziękuję: ein Wort, das dir in Warschau hilft`, Beschreibung wie Facebook.
+
+**X:**
+```
+Dziękuję: das Wort, das du in Warschau jeden Tag brauchst. 🇵🇱 Sonntags sagen wir es auf Deutsch: Danke. Welches polnische Wort hat dir geholfen?
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
+```
+
 ---
 
 ## Reel 14: Advent bei uns
@@ -881,6 +1216,18 @@ Kerzen, vertraute Lieder und die Vorfreude auf Weihnachten. Feier die Adventszei
 💬 Ob er stattfindet und was sonst ansteht, erfährst du zuerst in unserer WhatsApp-Gruppe → https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
 
 #Warschau #DeutscheInPolen #evangelisch
+```
+
+**YouTube:** Titel `Advent bei uns`, Beschreibung wie Facebook.
+
+**X:**
+```
+Advent bei uns. 🕯️ Kerzen, vertraute Lieder und die Vorfreude auf Weihnachten. Bring gern jemanden mit!
+
+⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21
+💬 WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+
+#Warschau #evangelisch
 ```
 
 ---

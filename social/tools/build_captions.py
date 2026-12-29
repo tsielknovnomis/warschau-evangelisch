@@ -55,7 +55,7 @@ REELS = [
     ("Reel 3", "Dein erster Gottesdienst", "Tag 9",
      "So läuft dein erster Gottesdienst bei uns ab. 🕊️\nKeine Anmeldung, kein Dresscode, kein Vorwissen nötig. Komm einfach, so wie du bist.", True),
     ("Reel 4", "Unser Pfarrer", "Tag 12",
-     "Darf ich vorstellen: Adam Bujok, unser Pfarrer. 🙌\nDrei Fragen, drei ehrliche Antworten. Und am Sonntag kannst du ihn persönlich kennenlernen.", True),
+     "Darf ich vorstellen: Adam Bujok, unser Pfarrer. 🙌\nEr feiert mit uns die Gottesdienste und ist für dich da. Am Sonntag kannst du ihn persönlich kennenlernen.", True),
     ("Reel 5", "Das Beste kommt danach", "Tag 17",
      "Das Beste kommt danach. ☕\nNach jedem Gottesdienst bleiben wir noch bei Kaffee und Gesprächen zusammen. Gerade wenn du neu in Warschau bist: Hier findest du Anschluss.", True),
     ("Reel 6", "Was die Lutherrose bedeutet", "Tag 24",
@@ -78,6 +78,65 @@ REELS = [
      "Advent bei uns. 🕯️\nKerzen, vertraute Lieder und die Vorfreude auf Weihnachten. Feier die Adventszeit mit uns auf Deutsch, mitten in Warschau. Bring gern jemanden mit!", True),
 ]
 
+# Short versions for X (280 characters, a link counts as 23). Keys in X_PLAIN get no service/WhatsApp ending.
+X = {
+    "Post 1": "Schön, dass du hier bist! 🕊️ Wir sind die deutschsprachige evangelische Gemeinde in Warschau. Du musst niemanden kennen, um dazuzugehören.",
+    "Post 2": "Neu in Warschau? Du bist nicht allein. 🌍 Bei uns triffst du Menschen, die das selbst erlebt haben. Komm einfach vorbei.",
+    "Post 3": "Wann ist der nächste Gottesdienst? 💬 In unserer WhatsApp-Gruppe erfährst du es immer zuerst.",
+    "Post 4": "Lieder, die du kennst. 🎶 Die Gesangbücher liegen bereit. Und wer nicht singen mag, hört einfach zu.",
+    "Post 5": "„Denn wo zwei oder drei versammelt sind in meinem Namen, da bin ich mitten unter ihnen.“ (Matthäus 18,20) Du bist herzlich eingeladen. 🕊️",
+    "Post 6": "Wusstest du? Gottesdienste auf Deutsch gibt es in Warschau schon seit den 1980er Jahren. 📜 Mehr: warschau-evangelisch.de/geschichte",
+    "Post 7": "Danke für diesen Sonntag! 🕊️ Erst Gottesdienst, dann lange beim Kaffee gesessen. Nächstes Mal bist du vielleicht auch dabei.",
+    "Post 8": "„Ein Christenmensch ist ein freier Herr über alle Dinge und niemand untertan. Ein Christenmensch ist ein dienstbarer Knecht aller Dinge und jedermann untertan.“ (Martin Luther, 1520)\n\nWas denkst du darüber?\n\n#Luther #evangelisch #Warschau",
+    "Post 9": "Mitten in Warschau steht die evangelische Dreifaltigkeitskirche. ⛪ Unsere Gottesdienste auf Deutsch feiern wir im Lutherischen Zentrum.",
+    "Post 10": "Gottesdienst auf Deutsch in Warschau. 🕘 Der Eingang ist auf der Rückseite, über die ul. Leona Schillera. Danach gibt es Kaffee.",
+    "Post 11": "Sonntag, kurz vor halb zehn: Die Kerzen brennen schon. 🕯️ Die Tür ist offen. Komm rein und such dir einen Platz.",
+    "Post 12": "Wir feiern Abendmahl. Es gehört bei uns in der Regel zu jedem Gottesdienst dazu.",
+    "Post 13": "Wir singen zusammen. 🎶 Auch wenn nicht jeder Ton sitzt. Das Gesangbuch liegt bereit.",
+    "Post 14": "Sonntag in Warschau. ☀️ Erst Gottesdienst, dann ein Spaziergang durch die Altstadt.",
+    "Post 15": "Es gibt Kuchen. ☕ Nach dem Gottesdienst sitzen wir noch zusammen. Bleib gern dabei, auch beim ersten Besuch.",
+    "Post 16": "Hier ist ein Platz für dich frei. Du musst dich nicht anmelden. Komm einfach vorbei.",
+    "Post 17": "„Dein Wort ist meines Fußes Leuchte und ein Licht auf meinem Wege.“ (Psalm 119,105) 🕯️ Eine gute Woche euch allen.",
+    "Post 18": "Der Eingang ist hinten. 📍 Von der ul. Miodowa um das Haus herum in die ul. Leona Schillera, dann in den 2. Stock.",
+    "Reel 1": "Wusstest du, dass es mitten in Warschau Gottesdienst auf Deutsch gibt? 🕊️ Wir freuen uns über jedes neue Gesicht.",
+    "Reel 2": "So findest du zu uns. 📍 Der Eingang liegt auf der Rückseite, über die ul. Leona Schillera. Dann in den 2. Stock.",
+    "Reel 3": "So läuft dein erster Gottesdienst bei uns ab. 🕊️ Du musst dich nicht anmelden. Komm einfach, so wie du bist.",
+    "Reel 4": "Darf ich vorstellen: Adam Bujok, unser Pfarrer. 🙌 Am Sonntag kannst du ihn persönlich kennenlernen.",
+    "Reel 5": "Das Beste kommt danach. ☕ Nach jedem Gottesdienst bleiben wir bei Kaffee und Gesprächen zusammen.",
+    "Reel 6": "Kreuz, Herz, Rose, Himmel, Ring: was die Lutherrose bedeutet. 🌹 Martin Luther hat sein Siegel 1530 selbst erklärt.",
+    "Reel 7": "Ein Gedanke aus unserer Predigt zum Mitnehmen. 🕊️",
+    "Reel 8": "Warum kommst du hierher? Drei Antworten aus unserer Gemeinde. 💛 Und was wäre deine?",
+    "Reel 9": "Das ist unser Vorstand: Jürgen, Jens und Simon. 👋 Sprich sie am Sonntag gern an.",
+    "Reel 10": "Muss ich glauben, um zu kommen? Nein. 🕊️ Fragen, Zweifel und Neugier sind bei uns willkommen.",
+    "Reel 11": "Ein Sonntagmorgen bei uns in 20 Sekunden. 🕊️ Kerzen, Lieder, Kaffee und Menschen, die sich freuen, dass du da bist.",
+    "Reel 12": "Bevor du kommst, ist schon einiges passiert. ☕ Danke an alle, die an jedem Gottesdienst-Sonntag mit anpacken! 💛",
+    "Reel 13": "Dziękuję: das Wort, das du in Warschau jeden Tag brauchst. 🇵🇱 Sonntags sagen wir es auf Deutsch: Danke. Welches polnische Wort hat dir geholfen?",
+    "Reel 14": "Advent bei uns. 🕯️ Kerzen, vertraute Lieder und die Vorfreude auf Weihnachten. Bring gern jemanden mit!",
+}
+X_PLAIN = {"Post 8"}
+X_END = f"⛪ Jeden 2. und 4. Sonntag, 09:30 Uhr, ul. Miodowa 21\n💬 WhatsApp-Gruppe: {WHATSAPP}\n\n#Warschau #evangelisch"
+
+# Video titles for YouTube Shorts (reels only)
+YT_TITLE = {
+    "Reel 1": "Gottesdienst auf Deutsch in Warschau", "Reel 2": "So findest du zu uns: der Weg zum Eingang",
+    "Reel 3": "Dein erster Gottesdienst bei uns", "Reel 4": "Unser Pfarrer Adam Bujok",
+    "Reel 5": "Nach dem Gottesdienst: Kaffee und Gespräche", "Reel 6": "Was die Lutherrose bedeutet",
+    "Reel 7": "Ein Satz aus der Predigt", "Reel 8": "Warum ich herkomme", "Reel 9": "Unser Vorstand stellt sich vor",
+    "Reel 10": "Muss ich glauben, um zu kommen?", "Reel 11": "Sonntagmorgen in 20 Sekunden", "Reel 12": "Bevor du kommst",
+    "Reel 13": "Dziękuję: ein Wort, das dir in Warschau hilft", "Reel 14": "Advent bei uns",
+}
+
+
+def x_caption(key: str) -> str:
+    return X[key] if key in X_PLAIN else f"{X[key]}\n\n{X_END}"
+
+
+def x_len(s: str) -> int:
+    """Length the way X counts it: links 23, emoji and other wide characters 2."""
+    import re
+    s = re.sub(r"https?://\S+|\b[\w-]+\.de(/\S*)?", "x" * 23, s)
+    return sum(1 if ord(c) < 0x1100 or 0x2000 <= ord(c) <= 0x206F else 2 for c in s)
+
 
 def caption(text: str, whatsapp_line: bool, fb: bool) -> str:
     link = WHATSAPP if fb else "Link im Profil"
@@ -94,13 +153,18 @@ def section(items) -> list[str]:
     for key, title, when, text, wa in items:
         out += [f"## {key}: {title}", f"*{when}*", "", "**Instagram:**", "```",
                 caption(text, wa, fb=False), "```", "", "**Facebook:**", "```",
-                caption(text, wa, fb=True), "```", "", "---", ""]
+                caption(text, wa, fb=True), "```", ""]
+        if key in YT_TITLE:
+            out += ["**YouTube:** Titel `" + YT_TITLE[key] + "`, Beschreibung wie Facebook.", ""]
+        out += ["**X:**", "```", x_caption(key), "```", "", "---", ""]
     return out
 
 
 lines = ["# Captions, fertig zum Kopieren", "",
-         "Für jeden Post und jedes Reel: eine Fassung für **Instagram** und eine für **Facebook**.",
+         "Für jeden Post und jedes Reel: je eine Fassung für **Instagram** (auch TikTok), **Facebook** (auch YouTube) und **X**.",
          "In der Meta Business Suite: **„Für jede Plattform anpassen“** wählen und die passende Fassung einfügen.",
          "", "# Feedposts", ""] + section(sorted(POSTS, key=lambda p: int(p[2].split()[1]))) + ["# Reels", ""] + section(REELS)
 Path(__file__).resolve().parent.parent.joinpath("start", "CAPTIONS.md").write_text("\n".join(lines), encoding="utf-8")
+for _k in X:
+    assert x_len(x_caption(_k)) <= 280, (_k, x_len(x_caption(_k)))
 print("CAPTIONS.md:", len(POSTS), "posts,", len(REELS), "reels")
