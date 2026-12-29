@@ -12,28 +12,28 @@
       }
     ],
     "line2": "30 Minuten vor dem Gottesdienst",
-    "until": 4.5
+    "until": 3.52
   },
   "texts": [
     {
       "t": "Jetzt fehlst nur noch du.",
-      "from": 15.4,
-      "to": 18.5,
+      "from": 13.09,
+      "to": 16.19,
       "kind": "title"
     }
   ],
   "clips": [
     {
       "src": "reel12/c1610.mp4",
-      "dur": 5.0
+      "dur": 4.2
     },
     {
       "src": "reel12/c1486.mp4",
-      "dur": 1.5
+      "dur": 1.3
     },
     {
       "src": "reel12/c1588.mp4",
-      "dur": 1.7,
+      "dur": 1.5,
       "zoom": [
         1.0,
         1.05
@@ -45,11 +45,11 @@
     },
     {
       "src": "reel12/c1513.mp4",
-      "dur": 2.1
+      "dur": 1.4
     },
     {
       "src": "reel12/c1608.mp4",
-      "dur": 2.1
+      "dur": 1.7
     },
     {
       "src": "reel12/c1627.mp4",
@@ -60,7 +60,7 @@
       "dur": 2.6
     }
   ],
-  "endAt": 18.7,
+  "endAt": 16.4,
   "endDur": 3.6,
   "endBg": "brand/endbg.jpg"
 }
