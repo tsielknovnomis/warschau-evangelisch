@@ -1,0 +1,77 @@
+Für Simon: Profile bei YouTube, X und Facebook anpassen
+
+Ziel: Wer ein Profil öffnet, soll in unsere WhatsApp-Gruppe kommen.
+Regel für Links: Geht nur ein Link, dann die WhatsApp-Gruppe. Gehen zwei, dann zuerst WhatsApp, danach die Website.
+
+WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+Website:         https://warschau-evangelisch.de
+
+Anzeigename überall: Evangelisch in Warschau
+
+Dateien dazu:
+- profilbild.png          (für YouTube und X)
+- youtube-banner.png      (YouTube)
+- x-header.png            (X)
+
+
+===== YOUTUBE =====
+Wo: studio.youtube.com > Anpassen
+
+1. Profilbild: profilbild.png
+2. Bannerbild: youtube-banner.png
+3. Name: Evangelisch in Warschau
+4. Handle: @warschau.evangelisch
+5. Links (in dieser Reihenfolge):
+   Titel "WhatsApp-Gruppe"  ->  https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+   Titel "Website"          ->  https://warschau-evangelisch.de
+6. Beschreibung:
+
+Evangelisch in Warschau: die deutschsprachige evangelisch-lutherische Gemeinde in Warschau.
+
+Hier findest du Predigten, Einblicke in unsere Gottesdienste und kurze Videos aus dem Gemeindeleben.
+
+Gottesdienst auf Deutsch: jeden 2. und 4. Sonntag, 9:30 Uhr
+Lutherisches Zentrum, ul. Miodowa 21, 2. Stock (Eingang über die ul. Leona Schillera), Warschau
+
+Termine und Neuigkeiten zuerst in der WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+Website: https://warschau-evangelisch.de
+
+
+===== X =====
+Wo: Profil > Profil bearbeiten (Nutzername: Einstellungen > Dein Account > Account-Informationen)
+
+1. Profilbild: profilbild.png
+2. Header: x-header.png
+3. Name: Evangelisch in Warschau
+4. Nutzername: @warschau_ev
+   (X erlaubt höchstens 15 Zeichen und keinen Punkt, deshalb die kurze Form)
+5. Ort: Warschau
+6. Website (nur ein Feld): https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+7. Bio:
+
+Evangelische Gemeinde auf Deutsch in Warschau ✝️ Gottesdienst jeden 2. + 4. Sonntag, 9:30 Uhr · ul. Miodowa 21. Komm, wie du bist.
+
+
+===== FACEBOOK =====
+Wo: Seite > Info > Bearbeiten (Nutzername: Seiteneinstellungen > Nutzername)
+Profilbild und Titelbild sind schon neu.
+
+1. Name: Evangelisch in Warschau
+2. Nutzername: warschau.evangelisch
+3. Links (in dieser Reihenfolge):
+   https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+   https://warschau-evangelisch.de
+4. Intro (kurzer Text oben):
+
+Evangelische Gemeinde auf Deutsch in Warschau. Gottesdienst jeden 2. und 4. Sonntag, 9:30 Uhr.
+
+5. Info-Text:
+
+Wir sind die deutschsprachige evangelisch-lutherische Gemeinde in Warschau. Bei uns feierst du Gottesdienst auf Deutsch und lernst Leute kennen.
+
+Gottesdienst: jeden 2. und 4. Sonntag, 9:30 Uhr
+Ort: Lutherisches Zentrum, ul. Miodowa 21, 2. Stock (Eingang über die ul. Leona Schillera)
+Danach: Kaffee und Gespräche
+
+Ob der Gottesdienst stattfindet und was sonst ansteht, steht zuerst in unserer WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
+Mehr: https://warschau-evangelisch.de

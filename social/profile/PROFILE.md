@@ -3,7 +3,8 @@
 Überall dasselbe Bild, derselbe Name, derselbe Ton. Ziel jedes Profils: Menschen in die WhatsApp-Gruppe holen und zum Gottesdienst einladen.
 
 **Name überall:** Evangelisch in Warschau
-**Handle (wo frei):** warschau.evangelisch (X und TikTok: `warschau_evangelisch`, falls der Punkt nicht erlaubt ist)
+**Handle (wo frei):** warschau.evangelisch (X: `warschau_ev`, dort höchstens 15 Zeichen und kein Punkt)
+**Links:** ein Feld → WhatsApp-Gruppe; zwei Felder → zuerst WhatsApp-Gruppe, dann Website. Zum Weitergeben an Simon: `FUER-SIMON.txt`.
 **Link überall:** https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8 (WhatsApp-Gruppe); zweiter Link, wo möglich: https://warschau-evangelisch.de
 
 ## Dateien
@@ -56,7 +57,6 @@ Lutherisches Zentrum, ul. Miodowa 21, 2. Stock (Eingang über die ul. Leona Schi
 
 Termine und Neuigkeiten zuerst in der WhatsApp-Gruppe: https://chat.whatsapp.com/DNeiA39J18v9kVa5ShSQM8
 Website: https://warschau-evangelisch.de
-Instagram: https://www.instagram.com/warschau.evangelisch/
 ```
 
 ### X (Bio, max. 160 Zeichen)
